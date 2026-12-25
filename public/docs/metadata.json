@@ -9,738 +9,861 @@
           "title": "Year",
           "dc:description": "The year to which the data is referred to. In source formulas it is referenced as (n)",
           "source": "",
+          "notes": "Runs from 1900. Years after the current one only have values for Rainbow_curve.",
           "@type": "Column"
         },
         {
           "title": "Total_population",
           "dc:description": "Total number of inhabitants",
-          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=10256",
+          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=59583",
+          "notes": "From 1900. Until 1963 only the first year of each decade is a census figure (1940 was adjusted downwards); the years in between are own estimates. From 1964 the figures are from INE. Each year uses the population on 1 January of the following year. The last two years are provisional or projected.",
           "@type": "Column"
         },
         {
           "title": "Population_25_50",
           "dc:description": "Total number of inhabitants between 25 and 50 years old",
-          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=10256",
+          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=59583",
+          "notes": "From 1964. Both ages included, 26 age groups in total. 1964-1969 are estimates scaled from Total_population. Each year uses the population on 1 January of the following year. The last two years are provisional or projected.",
           "@type": "Column"
         },
         {
           "title": "Population_25_60",
           "dc:description": "Total number of inhabitants between 25 and 60 years old",
-          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=10256",
+          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=59583",
+          "notes": "From 1964. Both ages included. 1964-1969 are estimates scaled from Population_25_50. Each year uses the population on 1 January of the following year. The last two years are provisional or projected.",
           "@type": "Column"
         },
         {
           "title": "Population_over18",
           "dc:description": "Total number of inhabitants 18 old or older",
-          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=10256",
+          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=59583",
+          "notes": "From 1970. Each year uses the population on 1 January of the following year. The last two years are provisional or projected.",
           "@type": "Column"
         },
         {
           "title": "Home_sales",
           "dc:description": "Total number of house sales",
           "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=6149",
+          "notes": "From 2003. 2003-2006 are estimates based on the number of approved mortgages; INE figures start in 2007. The current year is a projection based on the months available.",
           "@type": "Column"
          },
         {
           "title": "Inheritances",
           "dc:description": "Total number of house inheritances",
           "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=6149",
+          "notes": "From 2003. 2003-2006 are estimates that assume 3% fewer inheritances for each year further back; INE figures start in 2007. The current year is a projection based on the months available.",
           "@type": "Column"
         },
         {
           "title": "Donations",
           "dc:description": "Total number of house donations",
           "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=6149",
+          "notes": "From 2007. The current year is a projection based on the months available.",
           "@type": "Column"
         },
         {
           "title": "Swaps",
           "dc:description": "Total number of house swaps",
           "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=6149",
+          "notes": "From 2007. The current year is a projection based on the months available.",
           "@type": "Column"
         },
         {
           "title": "Others",
           "dc:description": "Other type of house acquisitions, such as land concentration, horizontal divisions, joint operations, operations that mix several types of acquisition, etc.",
           "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=6149",
+          "notes": "From 2007. The current year is a projection based on the months available.",
           "@type": "Column"
          },
         {
           "title": "Approved",
           "dc:description": "Total number of approved mortgages on houses. Law does mandate to communicate mortgage approvals",
           "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=3223&L=0",
+          "notes": "From 1995. 1995-2002 come from a study by Nóvoa Arechaga and López Suárez, and INE figures start in 2003. Because the source changes, the jump between 2002 and 2003 should not be read as real growth. The current year is a projection based on the months available.",
           "@type": "Column"
         },
         {
           "title": "Releases",
           "dc:description": "Total number of released mortgages on houses. Law does NOT mandate to communicate mortgage releases",
           "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=3227&L=0",
+          "notes": "From 1995. 1995-2005 are estimates based on approved mortgages (divided by 1.5 until 2002 and by 2 in 2003-2005); INE figures start in 2006. Around 35% of releases are estimated to go unregistered, so the real number is higher. The current year is a projection based on the months available.",
           "@type": "Column"
         },
         {
           "title": "Total_amount",
           "dc:description": "Total amount of money, in euros, borrowed for home mortgages",
           "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=3223&L=0",
+          "notes": "From 1995. The source changes between 2002 and 2003, as in Approved, so those two years are not directly comparable. The current year is a projection based on the months available.",
           "@type": "Column"
         },
         {
           "title": "Average_amount",
           "dc:description": "Average amount of money, in euros, borrowed for home mortgages",
           "source": "Total_amount/Approved",
+          "notes": "From 1995, in euros per mortgage. The source changes between 2002 and 2003, as in Approved.",
           "@type": "Column"
         },
         {
           "title": "Creditor_subrogation",
           "dc:description": "Total number of creditor subrogations",
           "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=13901&L=0",
+          "notes": "From 2006. The borrower moves an existing mortgage to another lender. The current year is a projection based on the months available.",
           "@type": "Column"
         },
         {
           "title": "Consumer_subrogation",
           "dc:description": "Total number of consumer subrogations",
           "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=13901&L=0",
+          "notes": "From 2006. A new borrower takes over an existing mortgage. The current year is a projection based on the months available.",
           "@type": "Column"
         },
         {
           "title": "Ratio_subrogations",
           "dc:description": "Ratio between creditor subrogations and consumer subrogation",
           "source": "Creditor_subrogation/Consumer_subrogation",
+          "notes": "From 2006. Above 1, changes of lender outnumber changes of borrower.",
           "@type": "Column"
         },
         {
           "title": "Loan_to_value",
           "dc:description": "Ratio between the average mortgage amount and the average value of an average size house",
           "source": "(Average_amount*100)/(Price_eum2*((Condos_m2*(Condominiums/(Single_family+Condominiums)))+(Single_family_m2*(Single_family/(Single_family+Condominiums)))))",
+          "notes": "From 1995, in percentage. The higher it is, the more indebted buyers are. It is an approximation: the home value uses the average size of the homes in that year's building permits, not of the homes sold.",
           "@type": "Column"
         },
         {
           "title": "Real_credit_movement",
           "dc:description": "Percentage change in the total amount of borrowed money year-on-year, minus inflation year-on-year",
           "source": "[[Total_amount(year n)*100/Total_amount(year n-1)]-100]-Inflation_CPI",
+          "notes": "From 1996, in percentage points. Positive values mean mortgage lending grew faster than inflation. 2003 is affected by the change of source in Total_amount.",
           "@type": "Column"
         },
         {
           "title": "Saldo_vivo",
           "dc:description": "Outstanding mortgage balance, in euros",
           "source": "https://www.bde.es/wbe/es/publicaciones/informacion-estadistica/boletin-estadistico/",
+          "notes": "From 1999. Amount of housing loans still to be repaid, according to the Bank of Spain. The current year is the last available month from <Importe de los saldos vivos. Préstamos y créditos a hogares e ISFLSH y sociedades no financieras. Entidades de crédito y EFC>",
           "@type": "Column"
         },
         {
           "title": "Average_mortgage_rate",
           "dc:description": "Average interest rate for the approved mortgages on houses. Considers both fixed and variable mortgages",
           "source": "https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/relacionados/tiposinteres/guia-textual/tiposinteresrefe/tabla_tipos_referencia_oficiales_mercado_hipotecario.html?anyo=d293dd0fb7626810VgnVCM10000083f614acRCRD#comboAnios",
+          "notes": "From 1999, in percentage. Bank of Spain average for loans of more than 3 years to buy non-subsidised housing, all credit institutions. The current year is a projection based on the months available.",
           "@type": "Column"
         },
         {
           "title": "Fixed_mortgages",
           "dc:description": "Percentage of mortgages approved on houses with fixed interest rate",
           "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=24459&L=0",
+          "notes": "From 2003. Fixed_mortgages and Variable_mortgages add up to 100. The current year is a projection based on the months available.",
           "@type": "Column"
         },
         {
           "title": "Variable_mortgages",
           "dc:description": "Percentage of mortgages approved on houses with variable interest rate",
           "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=24459&L=0",
+          "notes": "From 2003. Fixed_mortgages and Variable_mortgages add up to 100. The current year is a projection based on the months available.",
           "@type": "Column"
         },
         {
           "title": "Years_mortgage",
           "dc:description": "Average term, in years, for approved mortgages on houses",
           "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=24461&L=0",
+          "notes": "From 1999. 1999-2002 are estimates that repeat the 2003 value (23 years). The current year is a projection.",
           "@type": "Column"
         },
         {
           "title": "Euribor_1year",
           "dc:description": "Annual average of the Euribor, considering the monthly average",
           "source": "https://sdw.ecb.europa.eu/quickview.do?SERIES_KEY=143.FM.M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA",
+          "notes": "From 1979, in percentage. 1979-2001 are the 1-year Mibor, the previous reference rate in Spain; the Euribor is used from 2002. The current year is a projection based on the months available.",
           "@type": "Column"
         },
         {
           "title": "EURUSD_year_ave",
           "dc:description": "Yearly average exchange rate Euro/USdollar",
           "source": "https://www.investing.com/currencies/eur-usd-historical-data",
+          "notes": "From 1985, in US dollars per euro. The euro started in 1999; earlier years use the ECU, its predecessor. The current year is a projection of the average available months.",
           "@type": "Column"
         },
         {
           "title": "Euro_M3",
           "dc:description": "European Central Bank, Monetary aggregate M3, Annual Frequency, in euros",
           "source": "https://sdw.ecb.europa.eu/quickview.do;jsessionid=94B1161032223AF5B81C7B492EA5100F?SERIES_KEY=117.BSI.M.U2.Y.V.M30.X.1.U2.2300.Z01.E&start=&end=&submitOptions.x=0&submitOptions.y=0&trans=AF",
+          "notes": "From 1980. Refers to the whole euro area, not only Spain. Amount at the end of the year. The current year is a projection that represents the last available month.",
           "@type": "Column"
         },
         {
           "title": "Euro_M3_stock_per",
           "dc:description": "Percentage change in the euro M3 year-on-year",
-          "source": "[Euro_M3_bilions(year n)*100/Euro_M3_bilions(year n-1)]-100",
+          "source": "[Euro_M3(year n)*100/Euro_M3(year n-1)]-100",
+          "notes": "From 1981. Refers to the whole euro area, not only Spain.",
           "@type": "Column"
         },
         {
           "title": "BTCEUR_year_ave",
           "dc:description": "Yearly average exchange rate Bitcoin/Euro",
           "source": "https://finance.yahoo.com/quote/BTC-EUR/history?period1=1410912000&period2=1671753600&interval=1mo&filter=history&frequency=1mo&includeAdjustedClose=true&guccounter=1&guce_referrer=aHR0cHM6Ly9zcGFpbmhvdXNpbmcueHl6Lw&guce_referrer_sig=AQAAACSjRdLe6Q2UIR024FftYxRGvMdCaAPH5TcYnKU8YPXXHGWpbPqEJmnboCLsqmHf-iVxSXEQk26uYH1pYLKZ37Gymm3mmGnAFvxQHrsbBt0NqazlDx5dEVeLrQp1FopxnE_qa2KS6_b_wgGLOT0QvaPY0L9yW0LioQxFh_OS3P5I",
+          "notes": "From 2010, in euros per bitcoin. 2010-2014 are converted from prices in US dollars; from 2015 they are averages of monthly closing prices in euros. The current year is a projection of the average available months.",
           "@type": "Column"
          },
         {
           "title": "AUEUR_year_ave",
           "dc:description": "Yearly average exchange rate Gold(ounce)/Euro",
           "source": "https://www.gold.org/goldhub/data/gold-prices#registration-type=facebook&just-verified=1",
+          "notes": "From 1969, in euros per ounce. The current year is a projection of the average available months.",
           "@type": "Column"
         },
         {
           "title": "GDP_spain",
           "dc:description": "Annual GDP of Spain",
-          "source": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736164439&menu=resultados&idp=1254735576581",
+          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=67821",
+          "notes": "From 1964, in euros at current prices (not adjusted for inflation). The current year is a projection that assumes 5% growth.",
           "@type": "Column"
         },
         {
           "title": "Market_cap",
           "dc:description": "Approximation of the total market capitalization of Spain's Real Estate sector",
-          "source": "(Free_urbanland_km2*Price_urban_land*1000000)+(Price_eum2*Total_homes*86)+(Price_nonurban_land*(506006-Urbanland_km2*1000000)",
+          "source": "(Free_urbanland_km2*Price_urban_land*1000000)+(Price_eum2*Total_homes*86)+(Price_nonurban_land*(506006-Urbanland_km2)*1000000)",
+          "notes": "From 1964, in euros. Adds the value of homes, free urban land and non-urban land. 1964-2005 are estimates: Market_cap_basic multiplied by 1.46. All years assume an average home of 86 m2 (2021 census).",
           "@type": "Column"
         },
         {
           "title": "Market_cap_basic",
           "dc:description": "Approximation of the simplified market capitalization of Spain's Real Estate sector",
           "source": "Price_eum2*Total_homes*86",
+          "notes": "From 1964, in euros. Only the value of homes, without land. All years assume an average home of 86 m2 (2021 census). 1964-1984 use estimated prices (see Price_eum2).",
           "@type": "Column"
         },
         {
           "title": "Household_net_income",
           "dc:description": "Households net disposable income",
-          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=30906",
+          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=80331",
+          "notes": "From 1999, in euros. Total for all households, including non-profit institutions serving households. The current year is a projection.",
           "@type": "Column"
         },
         {
           "title": "Disposable_income_over18",
           "dc:description": "Average disposable income for population over 18 years old",
           "source": "Household_net_income/Population_over18",
+          "notes": "From 1999, in euros per person per year, not adjusted for inflation.",
           "@type": "Column"
         },
         {
           "title": "Income_constant_inflation",
           "dc:description": "Disposable income if it grew at inflation levels",
-          "source": "Disposable_income_over18(year n-1)*[1+(Inflation_CPI(year n)/100)]",
+          "source": "Income_constant_inflation(year n-1)*[1+(Inflation_CPI(year n)/100)], starting from Disposable_income_over18(1999)",
+          "notes": "From 1999, in euros per person per year. Starts at the real income of 1999 and then grows only with each year's inflation. If it is above Disposable_income_over18, income has lost purchasing power since 1999.",
           "@type": "Column"
         },
         {
           "title": "Income_constant_mortgage",
-          "dc:description": "Disposable income if it grew at mortgage rate levels",
-          "source": "Disposable_income_over18(year n-1)+(12*PMT_excel_function(Average_mortgage_rate/100/12,Years_mortgage*12,(Disposable_income_over18(year n-1)*5)*-1))",
+          "dc:description": "Disposable income plus one year of payments on a mortgage worth five times that income",
+          "source": "Disposable_income_over18+(12*PMT_excel_function(Average_mortgage_rate/100/12,Years_mortgage*12,(Disposable_income_over18*5)*-1))",
+          "notes": "From 1999, in euros per person per year. Income of the year plus one year of payments on a mortgage worth five times that income, at that year's average rate and term.",
           "@type": "Column"
         },
         {
           "title": "Income_constant_housing",
           "dc:description": "Disposable income if it grew at housing price levels",
-          "source": "Disposable_income_over18(year n-1)*[1+(Nominal_price_yoy_per(year n)/100)]",
+          "source": "Income_constant_housing(year n-1)*[1+((Price_IPVVR(year n)-Price_IPVVR(year n-1))/100)], starting from Disposable_income_over18(1999)",
+          "notes": "From 1999, in euros per person per year. Starts at the real income of 1999 and then grows each year by the change in Price_IPVVR, taking index points as percentages.",
           "@type": "Column"
         },
         {
           "title": "Income_vs_livingstandard",
-          "dc:description": "Income growth against housing and inflation growth",
-          "source": "((Income_constant_housing+(Income_constant_inflation-Disposable_income_over18))-Disposable_income_over18)+Disposable_income_over18(base year n)",
+          "dc:description": "Income growth against housing, inflation and mortgage payments growth",
+          "source": "Income_constant_housing+(Income_constant_inflation-Disposable_income_over18)+(Income_constant_mortgage-Disposable_income_over18)-Disposable_income_over18+Disposable_income_over18(1999)",
+          "notes": "From 1999, in euros. Combines how far income is from keeping up with housing prices, inflation and mortgage payments. The higher it is, the further income has fallen behind.",
           "@type": "Column"
         },
         {
           "title": "Housing_affordability",
           "dc:description": "Housing affordability index, Base 100 = 1999",
-          "source": "(Income_vs_houseandinflation*100)/Income_vs_houseandinflation(Base year n)",
+          "source": "(Income_vs_livingstandard*100)/Income_vs_livingstandard(1999)",
+          "notes": "From 1999. Considers income against housing prices, inflation and mortgage payments. A higher value means housing is less affordable; above 100, less affordable than in 1999.",
           "@type": "Column"
         },
         {
           "title": "Wage_norm_IPVVR",
           "dc:description": "Wage index, Base 51 = 1999, is Base 51 to match the Price_IPVVR of 1999",
-          "source": "(Disposable_income_over18*106)/Disposable_income_over18(Base year n)",
+          "source": "(Disposable_income_over18*51)/Disposable_income_over18(1999)",
+          "notes": "From 1999. Index of Disposable_income_over18, set to 51 in 1999 so that it starts level with Price_IPVVR.",
           "@type": "Column"
         },
         {
-           "title": "Dif_Wage__IPVVR",
+           "title": "Dif_Wage_IPVVR",
            "dc:description": "Value difference between the Wage index and the IPVVR",
-           "source": "(Price_IPVVR)-(Wage__base_106_2005)",
+           "source": "Price_IPVVR-Wage_norm_IPVVR",
+           "notes": "From 1999, in index points. Positive values mean housing prices have grown more than income since 1999.",
            "@type": "Column"
          },
         {
           "title": "Ideal_wage",
           "dc:description": "Wage required to completely pay off the mortgage with 5 years of full wage",
           "source": "Average_amount/5",
+          "notes": "From 1999, in euros per year. It is a reference value that assumes the full wage goes to repaying the loan and does not include interest.",
           "@type": "Column"
         },
         {
           "title": "Price_urban_land",
           "dc:description": "Price of urban land",
-          "source": "https://apps.fomento.gob.es/BoletinOnline2/?nivel=2&orden=36000000",
+          "source": "https://boletinestadistico.transportes.gob.es/2?nivel=2&orden=36000000",
+          "notes": "From 2004, in euros per m2. The current year is a projection of the data available.",
           "@type": "Column"
         },
         {
           "title": "Price_nonurban_land",
           "dc:description": "Price of agrarian land",
           "source": "https://www.mapa.gob.es/es/estadistica/temas/estadisticas-agrarias/economia/tierra-precios",
+          "notes": "From 1983, in euros per m2. Price of farm land. The last two years are provisional or projected.",
           "@type": "Column"
         },
         {
           "title": "Tx_land",
           "dc:description": "Number of transactions involving urban land",
-          "source": "https://apps.fomento.gob.es/BoletinOnline2/?nivel=2&orden=36000000",
+          "source": "https://boletinestadistico.transportes.gob.es/2?nivel=2&orden=36000000",
+          "notes": "From 2004. The current year is a projection of the data available.",
           "@type": "Column"
         },
         {
-          "title": "tx_juridicas_m2",
+          "title": "Tx_juridicas_m2",
           "dc:description": "Number of square meters transacted by legal entities involving urban land",
-          "source": "https://apps.fomento.gob.es/BoletinOnline2/?nivel=2&orden=36000000",
+          "source": "https://boletinestadistico.transportes.gob.es/2?nivel=2&orden=36000000",
+          "notes": "From 2004, in thousands of m2. The current year is a projection of the data available.",
           "@type": "Column"
         },
         {
           "title": "Tx_fisica_m2",
           "dc:description": "Number of square meters transacted by physical people involving urban land",
-          "source": "https://apps.fomento.gob.es/BoletinOnline2/?nivel=2&orden=36000000",
+          "source": "https://boletinestadistico.transportes.gob.es/2?nivel=2&orden=36000000",
+          "notes": "From 2004, in thousands of m2. The current year is a projection of the data available.",
           "@type": "Column"
         },
         {
           "title": "Free_urbanland_km2",
           "dc:description": "Amount of free urban land in km2",
           "source": "https://www.catastro.hacienda.gob.es/es-ES/estadisticas_7.html",
+          "notes": "From 2004. 2004-2005 are estimates that repeat the 2006 value. The last two years are provisional or projected.",
           "@type": "Column"
         },
         {
           "title": "Urbanland_km2",
           "dc:description": "Amount of urban land in km2, free or not",
           "source": "https://www.catastro.hacienda.gob.es/es-ES/estadisticas_7.html",
+          "notes": "From 2006. The last two years are provisional or projected.",
           "@type": "Column"
         },
         {
           "title": "Building_permits",
           "dc:description": "Number of building permits",
-          "source": "https://apps.fomento.gob.es/BoletinOnline/?nivel=2&orden=09000000",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=09000000",
+          "notes": "From 1991. Sum of Build, Reform and Demolish. One permit can cover several homes. The current year is a projection of the available months from <Total> <11. Visados de dirección de obra. Nº visados según tipo de obra>.",
           "@type": "Column"
         },
         {
           "title": "Build",
           "dc:description": "Number of permits requested for new buildings",
-          "source": "https://apps.fomento.gob.es/BoletinOnline/?nivel=2&orden=09000000",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=09000000",
+          "notes": "From 1991. One permit can cover several homes; for the number of homes see Single_family and Condominiums. The current year is a projection of the available months from <Obra Nueva> <11. Visados de dirección de obra. Nº visados según tipo de obra>.",
           "@type": "Column"
         },
         {
           "title": "Reform",
           "dc:description": "Number of permits requested for reforms",
-          "source": "https://apps.fomento.gob.es/BoletinOnline/?nivel=2&orden=09000000",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=09000000",
+          "notes": "From 1991. The current year is a projection of the available months from <Ampliacion> <Reforma y/o restauracion de edificios> <Reforma de locales> <Refuerzo o consolidacion de edificios> <Urbanizaciones> <Otros> <11. Visados de dirección de obra. Nº visados según tipo de obra>.",
           "@type": "Column"
         },
         {
           "title": "Demolish",
           "dc:description": "Number of permits requested for demolishing",
-          "source": "https://apps.fomento.gob.es/BoletinOnline/?nivel=2&orden=09000000",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=09000000",
+          "notes": "From 1991. The current year is a projection of the available months from <Demolicion> <11. Visados de dirección de obra. Nº visados según tipo de obra>.",
           "@type": "Column"
         },
         {
           "title": "Permits_legalentity",
-          "dc:description": "Number of permits requested by legal entities",
-          "source": "https://apps.fomento.gob.es/BoletinOnline/?nivel=2&orden=09000000",
+          "dc:description": "Number of homes in the permits requested by legal entities",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=09000000",
+          "notes": "From 1991. Counts the homes included in the permits, not the permits, so it is not comparable with Building_permits. The current year is a projection of the available months from <Sociedades mercantiles> <Cooperativas> <Otros> <7. Visados de dirección de obra: Obra nueva, ampliación y/o reforma. Nº de viviendas según clase de promotor>.",
           "@type": "Column"
         },
         {
           "title": "Permits_individuals",
-          "dc:description": "Number of permits requested by individuals",
-          "source": "https://apps.fomento.gob.es/BoletinOnline/?nivel=2&orden=09000000",
+          "dc:description": "Number of homes in the permits requested by individuals",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=09000000",
+          "notes": "From 1991. Counts the homes included in the permits, not the permits, so it is not comparable with Building_permits. The current year is a projection of the available months from <Personas físicas y comunidades de propietarios> <7. Visados de dirección de obra: Obra nueva, ampliación y/o reforma. Nº de viviendas según clase de promotor>.",
           "@type": "Column"
         },
         {
           "title": "Permits_publicadmin",
-          "dc:description": "Number of permits requested by public entities",
-          "source": "https://apps.fomento.gob.es/BoletinOnline/?nivel=2&orden=09000000",
+          "dc:description": "Number of homes in the permits requested by public entities",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=09000000",
+          "notes": "From 1991. Counts the homes included in the permits, not the permits, so it is not comparable with Building_permits. The current year is a projection of the available months from <Administraciones públicas> <7. Visados de dirección de obra: Obra nueva, ampliación y/o reforma. Nº de viviendas según clase de promotor>.",
           "@type": "Column"
         },
         {
           "title": "Single_family",
-          "dc:description": "Number of permits requested to build single family units",
-          "source": "https://www.fomento.gob.es/BE/?nivel=2&orden=09000000",
+          "dc:description": "Number of single family units in the permits requested",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=09000000",
+          "notes": "From 1991. Counts homes, not permits. They are authorised homes, which may be finished later or not at all. The current year is a projection of the available months from <Número de viviendas - Unifamiliar> <6. Visados de dirección de obra: Obra nueva, ampliación y/o reforma. Nº de viviendas y superficie media según tipo de obra y destino principal>.",
           "@type": "Column"
         },
         {
           "title": "Single_family_m2",
           "dc:description": "Average size, in m2, of single family units",
-          "source": "https://www.fomento.gob.es/BE/?nivel=2&orden=09000000",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=09000000",
+          "notes": "From 1991. The current year is a projection of the available months from <Superficie media por viviendas - Unifamiliar> <6. Visados de dirección de obra: Obra nueva, ampliación y/o reforma. Nº de viviendas y superficie media según tipo de obra y destino principal>.",
           "@type": "Column"
         },
         {
           "title": "SF_cost",
           "dc:description": "Amount of money, in euros, spend to build all the requested single family units",
-          "source": "https://www.fomento.gob.es/BE/?nivel=2&orden=09000000",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=09000000",
+          "notes": "From 1991. Construction budget declared in the permits (PEM). Does not include land, professional fees or taxes. The current year is a projection of the available months from <Unifamiliares> <3. Visados de dirección de obra: Obra nueva. Presupuesto de ejecución material según destino principal>.",
           "@type": "Column"
         },
         {
           "title": "SF_cost_ave",
           "dc:description": "Average cost for building a single family unit",
           "source": "SF_cost/Single_family",
+          "notes": "From 1991, in euros per home. Construction budget only (see SF_cost).",
           "@type": "Column"
         },
         {
           "title": "SF_cost_m2",
           "dc:description": "Average cost, per m2, of building a single family unit",
           "source": "SF_cost_ave/Single_family_m2",
+          "notes": "From 1991, in euros per m2. Construction budget only (see SF_cost).",
           "@type": "Column"
         },
         {
           "title": "Condominiums",
-          "dc:description": "Number of permits requested to build condominiums units",
-          "source": "https://www.fomento.gob.es/BE/?nivel=2&orden=09000000",
+          "dc:description": "Number of condominium units in the permits requested",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=09000000",
+          "notes": "From 1991. Counts homes, not permits. They are authorised homes, which may be finished later or not at all. The current year is a projection of the available months from <Número de viviendas - En bloque> <6. Visados de dirección de obra: Obra nueva, ampliación y/o reforma. Nº de viviendas y superficie media según tipo de obra y destino principal>.",
           "@type": "Column"
         },
         {
           "title": "Condos_m2",
           "dc:description": "Average size, in m2, of condominiums units",
-          "source": "https://www.fomento.gob.es/BE/?nivel=2&orden=09000000",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=09000000",
+          "notes": "From 1991. The current year is a projection of the available months from <Superficie media por viviendas - En bloque> <6. Visados de dirección de obra: Obra nueva, ampliación y/o reforma. Nº de viviendas y superficie media según tipo de obra y destino principal>.",
           "@type": "Column"
         },
         {
           "title": "Condos_cost",
           "dc:description": "Amount of money, in euros, spend to build all the requested condominiums units",
-          "source": "https://www.fomento.gob.es/BE/?nivel=2&orden=09000000",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=09000000",
+          "notes": "From 1991. Construction budget declared in the permits (PEM). Does not include land, professional fees or taxes. The current year is a projection of the available months from <En bloque> <3. Visados de dirección de obra: Obra nueva. Presupuesto de ejecución material según destino principal>.",
           "@type": "Column"
          },
         {
           "title": "Condos_cost_ave",
           "dc:description": "Average cost for building a condominium unit",
           "source": "Condos_cost/Condominiums",
+          "notes": "From 1991, in euros per home. Construction budget only (see Condos_cost).",
           "@type": "Column"
         },
         {
           "title": "Condos_cost_m2",
           "dc:description": "Average cost, per m2, of building a condominium unit",
           "source": "Condos_cost_ave/Condos_m2",
+          "notes": "From 1991, in euros per m2. Construction budget only (see Condos_cost).",
           "@type": "Column"
         },
         {
           "title": "Ratio_price_cost",
           "dc:description": "Ratio between the average housing price and the average construction cost",
           "source": "Price_eum2/[(Condos_cost_m2+SF_cost_m2)/2)]",
+          "notes": "From 1991. A value of 2 means homes sell for twice their construction cost. A higher ratio points to higher margins for builders, although a significant part of the margin is taxes. The cost does not include land.",
           "@type": "Column"
         },
         {
           "title": "Cost_production_ave",
-          "dc:description": "",
-          "source": "[(SF_cost_m2(n)+Condos_cost_m2(n))*100/(SF_cost_m2(n-1)+Condos_cost_m2(n-1))]-100",
+          "dc:description": "Year-on-year change in construction costs",
+          "source": "1992-2005: [(SF_cost_m2(n)+Condos_cost_m2(n))*100/(SF_cost_m2(n-1)+Condos_cost_m2(n-1))]-100. From 2006: Cost_edification(n)-Cost_edification(n-1)",
+          "notes": "From 1992. Yearly change in construction costs. 1992-2005 are the percentage change in the cost per m2 declared in building permits; from 2006 it is the change in Cost_edification, in index points.",
           "@type": "Column"
         },
         {
           "title": "Cost_edification",
-          "dc:description": "Índice de costes del sector de la construcción (Base Enero 2015=100)",
-          "source": "https://apps.fomento.gob.es/BoletinOnline/?nivel=2&orden=08000000",
+          "dc:description": "Índice de costes del sector de la construcción (Base 2021=100)",
+          "source": "https://boletinestadistico.transportes.gob.es/?nivel=2&orden=08000000",
+          "notes": "From 2005. Index with 2021 = 100. Covers labour and materials for all building work. The current year is a projection from the available months from <Indice de costes del sector de la construcción, Base Enero 2015=100, Total Edificación, ponderado mano de obra y consumo materiales>",
           "@type": "Column"
         },
         {
           "title": "Total_homes",
           "dc:description": "Total de viviendas por comunidades autónomas y provincias",
-          "source": "https://apps.fomento.gob.es/BoletinOnline2/?nivel=2&orden=33000000",
+          "source": "https://boletinestadistico.transportes.gob.es/2?nivel=2&orden=33000000",
+          "notes": "From 1900. All homes, not only main residences. Until 2000 only 1950, 1960, 1970, 1981 and 1991 come from published sources; the other years are own estimates, and those before 1950 are the least certain. Ministry figures are used from 2001. The current year is a projection.",
           "@type": "Column"
         },
         {
           "title": "New_homes",
           "dc:description": "Total of new homes build per year",
           "source": "Total_homes(n)-Total_homes(n-1)",
+          "notes": "From 1900. Until 1970 they are estimates: construction workers divided by an assumed number of workers per home (from 9 in 1900 to 3.6 in 1970). From 1971 it is the yearly change in Total_homes. The current year is the sum of Private_housing and Public_housing.",
           "@type": "Column"
         },
         {
           "title": "Private_housing",
           "dc:description": "Total number of private homes build per year",
-          "source": "https://apps.fomento.gob.es/BoletinOnline2/?nivel=2&orden=32000000",
+          "source": "https://boletinestadistico.transportes.gob.es/2?nivel=2&orden=32000000",
+          "notes": "From 1991. Finished homes sold at market price. The current year is a projection of the available months from <3.2. Número de viviendas libres terminadas>.",
           "@type": "Column"
         },
         {
           "title": "Public_housing",
           "dc:description": "Total number of public homes build per year",
-          "source": "https://apps.fomento.gob.es/BoletinOnline2/?nivel=2&orden=31000000",
+          "source": "https://boletinestadistico.transportes.gob.es/2?nivel=2&orden=31000000",
+          "notes": "From 1991. Subsidised homes that received their final official approval, under national and regional plans. The current year is a projection of the available months from <1.6. Número de calificaciones definitivas. Planes estatales y planes autonómicos>.",
           "@type": "Column"
         },
         {
           "title": "Inhabitants_per_home",
           "dc:description": "Total inhabitants per home",
           "source": "(Total_population/Total_homes)",
+          "notes": "From 1900. Uses all homes, including empty and second homes, so it differs from Average_people_home. 1900-1969 are estimates.",
           "@type": "Column"
         },
         {
           "title": "Average_people_home",
           "dc:description": "Average number of people per home",
           "source": "https://www.epdata.es/proyeccion-numero-medio-personas-hogar-espana-2035/de078c7c-473a-4ade-bc1e-668b2a9677ae",
+          "notes": "From 1900. Household size. 1900-1970 are estimates based on Fertility_rate. The years between 1971, 1981, 1991 and 2001 are filled in with a steady yearly change. The current year is a projection.",
           "@type": "Column"
         },
         {
           "title": "Fertility_rate",
           "dc:description": "Total fertility_rate in Spain",
-          "source": "Human Fertility (dot) org, Spain, and La fecundidad de las provincias españolas en perspectiva histórica, de Margarita Delgado, ISSN: 0014-1496",
+          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=1441&L=06",
+          "notes": "From 1900. Average number of children per woman. 1900-1921 are estimates. Human Fertility (dot) org, Spain, and La fecundidad de las provincias españolas en perspectiva histórica, de Margarita Delgado, ISSN: 0014-1496. The last two years are provisional or projected.",
           "@type": "Column"
         },
         {
           "title": "Per_new_homes",
           "dc:description": "Percentage change of homes year-on-year",
           "source": "(Total_homes(n)*100/Total_homes(n-1))-100",
+          "notes": "From 1971.",
           "@type": "Column"
         },
         {
           "title": "Pop_abs_yoy",
           "dc:description": "Change of population year-on-year",
           "source": "(Total_population(n)-Total_population(n-1)",
+          "notes": "From 1900, in number of people. Most years before 1964 rely on population estimates (see Total_population).",
           "@type": "Column"
         },
         {
           "title": "Population_yoy",
           "dc:description": "Percentage change of population year-on-year",
           "source": "(Total_population(n)*100/Total_population(n-1))-100",
+          "notes": "From 1901. Most years before 1964 rely on population estimates (see Total_population).",
           "@type": "Column"
         },
         {
           "title": "Balance_hogares",
           "dc:description": "Housing balance",
-          "source": "Per_new_homes-(Population_yoy/Average_people_home)",
+          "source": "New_homes-(Pop_abs_yoy/Average_people_home)",
+          "notes": "From 1900, in number of homes. New homes minus the homes needed for that year's population growth, given the average household size. Positive means a surplus and negative a deficit. 1900-1970 are estimates.",
           "@type": "Column"
         },
         {
           "title": "Employed_constr",
           "dc:description": "Total employees in the construction sector",
-          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=65986",
+          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=65123",
+          "notes": "From 1900, in number of people. Until 1989 they are historical estimates by Leandro Prados de la Escosura (2017). From 1990 it is the average of the four quarters of INE's Labour Force Survey. The current year is a projection <Ocupados por sexo y rama de actividad (Ambos sexos, Construcción, Valor absoluto)>. How to update: take 'Ocupados, Ambos sexos, Construcción, Valor absoluto, Total Nacional' from the quarterly table https://www.ine.es/jaxiT3/Tabla.htm?t=65123 (INE series EPA398167), average the published quarters and multiply by 1,000, because INE gives thousands of people and this column is in people. When Q4 is out, replace it with the yearly figure from https://www.ine.es/jaxiT3/Tabla.htm?t=65986 (series EPA644697), also multiplied by 1,000.",
           "@type": "Column"
         },
         {
           "title": "Cement_mt",
           "dc:description": "Apparent cement consumption",
-          "source": "https://tematicas.org/sintesis-economica/indicadores-de-produccion-y-demanda-nacional/consumo-aparente-de-cemento/",
+          "source": "https://industria.gob.es/es-es/estadisticas/paginas/estadistica-cemento.aspx",
+          "notes": "From 1964, in thousands of tonnes. Also used to estimate housing prices between 1964 and 1984. The current year is a projection based on the available months for <Consumo aparente de cemento>",
           "@type": "Column"
         },
         {
           "title": "Legal_entity",
           "dc:description": "Home sales and purchases by legal entities",
           "source": "https://www.registradores.org/actualidad/portal-estadistico-registral/estadisticas-de-propiedad",
+          "notes": "From 2011, as a percentage of all home purchases. Includes companies and investment funds. Legal_entity, Nationals and Foreigners add up to 100. The current year is a projection.",
           "@type": "Column"
         },
         {
           "title": "Nationals",
           "dc:description": "Home sales and purchases by national population (with spanish nationality)",
           "source": "https://www.registradores.org/actualidad/portal-estadistico-registral/estadisticas-de-propiedad",
+          "notes": "From 2011, as a percentage of all home purchases. Calculated as what remains after Legal_entity and Foreigners.",
           "@type": "Column"
          },
         {
           "title": "Foreigners",
           "dc:description": "Home sales and purchases by foreign population, adjusted",
           "source": "(Foreigner percentage *(100-Legal_entity))/100, foreigner percentage available at https://www.registradores.org/actualidad/portal-estadistico-registral/estadisticas-de-propiedad",
+          "notes": "From 2011, as a percentage of all home purchases. Includes resident and non-resident foreigners. The registrars' percentage is adjusted so that purchases by legal entities are also counted in the total. The current year is a projection.",
           "@type": "Column"
         },
         {
           "title": "Owned_per",
           "dc:description": "Percentage of owned houses",
           "source": "https://www.ine.es/dynt3/inebase/index.htm?padre=792&capsel=792",
+          "notes": "From 2004. Main residences only, according to INE's Living Conditions Survey <Viviendas - Hogares por régimen de tenencia de la vivienda y tipo de hogar>. The current year is a projection.",
           "@type": "Column"
         },
         {
           "title": "Rented_per",
           "dc:description": "Percentage of rented houses",
           "source": "https://www.ine.es/dynt3/inebase/index.htm?padre=792&capsel=792",
+          "notes": "From 2004. Main residences only, according to INE's Living Conditions Survey <Viviendas - Hogares por régimen de tenencia de la vivienda y tipo de hogar>. The current year is a projection.",
           "@type": "Column"
          },
         {
           "title": "Freely_loaned_per",
           "dc:description": "Percentage of freely loaned houses",
           "source": "https://www.ine.es/dynt3/inebase/index.htm?padre=792&capsel=792",
+          "notes": "From 2004. Main residences only, according to INE's Living Conditions Survey <Viviendas - Hogares por régimen de tenencia de la vivienda y tipo de hogar>. Normally homes lent between family members. The current year is a projection.",
           "@type": "Column"
         },
         {
           "title": "Rent_price_IPVA",
-          "dc:description": "Price of renting a house according to INE, base 100 2015",
+          "dc:description": "Price of renting a house according to INE, base 100 2025",
           "source": "https://www.ine.es/dynt3/inebase/index.htm?padre=8306&capsel=8306",
+          "notes": "From 2011. Index shown here with 2025 = 100. It is an experimental statistic by INE.",
           "@type": "Column"
         },
         {
           "title": "Idealista_rent_100",
-          "dc:description": "Price of renting a house according to idealista, base 100 2015",
-          "source": "((Rent_price_eum2(n))*100)/Rent_price_eum2(2015)",
+          "dc:description": "Price of renting a house according to idealista, base 100 2025",
+          "source": "((Rent_price_eum2(n))*100)/Rent_price_eum2(2025)",
+          "notes": "From 2006. Index with 2025 = 100. Based on asking rents in listings, not on signed contracts.",
           "@type": "Column"
         },
         {
           "title": "Rent_price_eum2",
           "dc:description": "Price of renting a house per m2 according to idealista",
           "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/",
+          "notes": "From 2006, in euros per m2 per month. Asking rents in listings, not signed contracts. The current year is a projection based on the available months. How to update: open the source page, take the monthly prices for Spain (España, €/m2) and average the published months of the year. When December is out, use the average of the 12 months.",
           "@type": "Column"
         },
         {
           "title": "Price_per",
           "dc:description": "Percentage change of price rent year-on-year, Idealista",
           "source": "((Rent_price_eum2*100(n))/Rent_price_eum2(n-1))-100",
+          "notes": "From 2007. Based on asking rents in listings.",
           "@type": "Column"
         },
         {
           "title": "Rent_ROI_gross",
           "dc:description": "Number of years to fully recover a home purchase, gross value, Idealista",
           "source": "Idealista_price/(Rent_price_eum2*12)",
+          "notes": "From 2007, in years. Uses Idealista asking prices for both purchase and rent, without deducting any expenses. More years means a lower return.",
           "@type": "Column"
         },
         {
           "title": "Rent_ROI_net",
           "dc:description": "Number of years to fully recover a home purchase, net value, Idealista",
           "source": "Idealista_price/((Rent_price_eum2*12)*0.75)",
+          "notes": "From 1986, in years. Like Rent_ROI_gross, but deducting 25% of the rent for expenses. 1986-2006 are a fixed estimate of 25 years.",
           "@type": "Column"
         },
         {
           "title": "Idealista_price",
           "dc:description": "Price of buying a house per m2, according to Idealista.com",
           "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/",
+          "notes": "From 2007, in euros per m2. Asking prices in listings, normally higher than the final sale price (see Price_eum2). The current year is a projection based on the available months. How to update: open the source page, take the monthly prices for Spain (España, €/m2) and average the published months of the year. When December is out, use the average of the 12 months. The monthly prices also go in the Quarterly sheet of the workbook, columns J, K and L (first, second and third month of each quarter).",
           "@type": "Column"
         },
         {
           "title": "Idealista_mortgage_86m",
-          "dc:description": "Average mortgage monthly payment, house price according to Idealista.com",
-          "source": "PAYMENT((Average_mortgage_rate/100)/12,Years_mortgage*12,(Idealista_price*100))*-1",
+          "dc:description": "Average mortgage monthly payment for a house of 86 square meters, house price according to Idealista.com",
+          "source": "PAYMENT((Average_mortgage_rate/100)/12,Years_mortgage*12,(Idealista_price*86))*-1",
+          "notes": "From 2007, in euros per month. For an 86 m2 home (the national average) with 100% of the price financed. Does not include purchase taxes, insurance or other expenses.",
           "@type": "Column"
         },
         {
           "title": "Idealista_house_100",
-          "dc:description": "Price of a house according to idealista, base 100 2015",
-          "source": "((Idealista_price(n))*100)/Idealista_price(2015)",
+          "dc:description": "Price of a house according to idealista, base 100 2025",
+          "source": "((Idealista_price(n))*100)/Idealista_price(2025)",
+          "notes": "From 2007. Index with 2025 = 100. Based on asking prices in listings.",
           "@type": "Column"
         },
         {
           "title": "Idealista_rent_86m",
-          "dc:description": "Price of renting a house of 100 square meters, Idealista",
-          "source": "Rent_price_eum2*100",
+          "dc:description": "Price of renting a house of 86 square meters, Idealista",
+          "source": "Rent_price_eum2*86",
+          "notes": "From 2006, in euros per month. Calculated for an 86 m2 home (the national average), the same size as Idealista_mortgage_86m.",
           "@type": "Column"
         },
         {
           "title": "Price_eum2",
           "dc:description": "Price (nominal) of buying a house per m2, according to spanish notaries",
           "source": "https://penotariado.com/inmobiliario/ca/cercador-preu-habitatge",
+          "notes": "From 1964, in euros per m2. Combines three sources: 1964-1984 are estimates based on cement consumption, 1985-2006 come from Sociedad de Tasación, and from 2007 they are the sale prices recorded by notaries. The current year is a projection based on the available months. How to update: take the price per m2 of all housing in Spain for each single month from the notaries' monthly notes at https://penotariado.com/inmobiliario/ca/noticies-habitatge and average the published months of the year. The site refuses automatic downloads, so open it in a browser. Do not use the main price on the source page's map, which covers the last 12 months, or the price from the notaries' Observatorio, which covers flats only.",
           "@type": "Column"
          },
          {
            "title": "Price_IPVVR",
            "dc:description": "The index price based on the repeat-sales pricing technique, known as Case-Shiller Index",
            "source": "https://www.registradores.org/ca/actualidad/portal-estadistico-registral",
+           "notes": "From 1994. Smoothed arithmetic index (IPVVR aritmético suavizado) published by Registradores de España. Compares the prices of homes sold at least twice, so it is less affected by changes in the type of home sold. Recent years show the fourth quarter, as first published in each year's report; older years, up to about 2020, are yearly averages. The current year shows the latest quarter available. The whole series is revised in every report, so values may differ from the latest one. How to update: take the latest quarter of 'IPVVR aritmético suavizado' from the registrars' newest quarterly report (Informes trimestrales, on the source page). Do not average the quarters. When the yearbook (Anuario) is out, replace it with its fourth quarter. Do not change past years to the revised values of newer reports.",
            "@type": "Column"
          },
          {
             "title": "Price_IPV",
-            "dc:description": "The index price by INE, base 100 2015",
+            "dc:description": "The index price by INE, base 100 2025",
             "source": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736152838&menu=resultados&idp=1254735976607#_tabs-1254736195138",
+            "notes": "From 2007. INE House Price Index (IPV), 2025 = 100. Yearly average of the quarterly index. The current year is the average of the quarters available so far. How to update: take 'Índice general, Nacional' from the quarterly table https://www.ine.es/jaxiT3/Tabla.htm?t=79563 (INE series IPV1209) and average the published quarters. When Q4 is out, use the average of the four quarters, which matches INE's own yearly average (series IPV1276, in a different table). If INE changes the base year, replace the whole column, not only the new year.",
             "@type": "Column"
         },
         {
           "title": "Inflation_CPI",
           "dc:description": "Average inflation (CPI) by year",
-          "source": "https://www.inflation.eu/en/inflation-rates/spain/historic-inflation/cpi-inflation-spain.aspx",
+          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=76134",
+          "notes": "From 1964, in percentage. Average of the monthly year-on-year changes in the general CPI. Earlier years were taken from inflation.eu, which is no longer available; from 2026 the data come from INE. The current year is the average of the months available so far. How to update: take 'Índice general, Variación anual, Nacional' from the monthly table https://www.ine.es/jaxiT3/Tabla.htm?t=76134 (INE series IPC290750) and average the published months of the year. When December is out, use the average of the 12 months.",
           "@type": "Column"
         },
         {
           "title": "CPI_1985",
           "dc:description": "Average inflation by year, Base 1985=100",
           "source": "CPI_1985(n)+Inflation_CPI(n+1)",
+          "notes": "From 1985. Adds up the yearly inflation rates instead of compounding them, so it rises less than an official price index.",
           "@type": "Column"
         },
         {
           "title": "Overrated_inflation",
           "dc:description": "Accumulate of overrated inflation",
           "source": "((Price_eum2(n)*Inflation_CPI(n))/100)+Overrated_inflation(n-1)",
+          "notes": "From 1985, in euros per m2. Intermediate step used to calculate Real_price_over.",
           "@type": "Column"
         },
         {
           "title": "Real_price_over",
           "dc:description": "Real value overrated, it discounts the amount of inflation rate on a yearly basis, generating a compound that overrates inflation",
           "source": "Price_eum2-Overrated_inflation",
+          "notes": "From 1964, in euros per m2. Used in the Rainbow model to make price cycles easier to see. It exaggerates the effect of inflation, so use Real_price to know the real value. 1964-1984 are estimates based on cement consumption.",
           "@type": "Column"
         },
         {
           "title": "Real_price",
           "dc:description": "Real value price",
           "source": "Price_eum2(n)/CPI_1985(n)*100",
+          "notes": "From 1964, in 1985 euros per m2. 1964-1984 are estimates based on cement consumption. Inflation is discounted with CPI_1985.",
           "@type": "Column"
         },
         {
           "title": "IR_yoy_per",
           "dc:description": "Difference of the euribor year-on-year",
           "source": "Euribor_1year(n)-Euribor_1year(n-1)",
+          "notes": "From 1980, in percentage points. Positive values mean interest rates went up. Uses the Mibor until 2001 (see Euribor_1year).",
           "@type": "Column"
         },
         {
           "title": "Nominal_price_yoy_per",
           "dc:description": "Percentage change of nominal price year-on-year",
           "source": "((Price_eum2*100(n))/Price_eum2(n-1))-100",
+          "notes": "From 1986. Not adjusted for inflation. The price source changes between 2006 and 2007 (see Price_eum2).",
           "@type": "Column"
         },
         {
           "title": "Real_price_yoy_per",
           "dc:description": "Percentage change of real price year-on-year",
           "source": "Nominal_price_yoy_per-Inflation_CPI",
+          "notes": "From 1986, in percentage points. Positive values mean prices grew more than inflation.",
           "@type": "Column"
         },
         {
           "title": "Sales_yoy_per",
           "dc:description": "Percentage change of sales year-on-year",
           "source": "((Home_sales*100(n))/Home_sales(n-1))-100",
+          "notes": "From 2004. 2004-2006 repeat the growth in mortgages, because sales for those years are estimated from them.",
           "@type": "Column"
         },
         {
           "title": "Credit_yoy_per",
           "dc:description": "Percentage change of mortgages approvals year-on-year",
           "source": "((Approved*100(n))/Approved(n-1))-100",
+          "notes": "From 1996. Measures the number of mortgages, not the amount. The large rise in 2003 is due to the change of source in Approved, not to real growth.",
           "@type": "Column"
         },
         {
           "title": "Unemployment_yoy_per",
           "dc:description": "Percentage of unemployment",
-          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=65995",
+          "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=65219",
+          "notes": "From 1986, in percentage. Average unemployment rate of the year (INE, EPA), not its change from the previous year, despite the column name. The current year is the average of the quarters available so far. How to update: take 'Tasa de paro, Ambos sexos, Total, Total Nacional' from the quarterly table https://www.ine.es/jaxiT3/Tabla.htm?t=65219 (INE series EPA423474) and average the published quarters. When Q4 is out, replace it with the yearly figure from https://www.ine.es/jaxiT3/Tabla.htm?t=65995 (series EPA648630). INE sometimes revises past years, so check them too.",
           "@type": "Column"
         },
         {
           "title": "Price_risk",
           "dc:description": "Index to measure the risk of price",
           "source": "https://spainhousing.eu/posts/baronotes.html",
+          "notes": "From 1975, from 0 to 100. Places Real_price between its lowest (0) and highest (100) value of the last 15 years.",
           "@type": "Column"
         },
         {
           "title": "Mortgage_risk",
           "dc:description": "Index to measure the risk of mortgages",
           "source": "https://spainhousing.eu/posts/baronotes.html",
+          "notes": "From 1995, from 0 to 100. Compares Approved with two demographic limits: 100 means at least one mortgage per person of a single age group (Population_25_50 divided by 26), and 0 means half of that or less.",
           "@type": "Column"
         },
         {
           "title": "Sales_risk",
           "dc:description": "Index to measure the risk of home sales",
           "source": "https://spainhousing.eu/posts/baronotes.html",
+          "notes": "From 2003, from 0 to 100. Compares Home_sales with two demographic limits: 100 means at least one sale per person of a single age group (Population_25_50 divided by 26), and 0 means half of that or less.",
           "@type": "Column"
         },
         {
           "title": "Wage_risk",
           "dc:description": "Index to measure the risk of wages",
           "source": "https://spainhousing.eu/posts/baronotes.html",
+          "notes": "From 1999, from 0 to 100. 100 is the year when housing prices were furthest ahead of wages, and 0 the year when they were closest. Past values can change when a new year sets a record.",
           "@type": "Column"
         },
         {
           "title": "Production_risk",
           "dc:description": "Index to measure the risk of builders profit margins",
           "source": "https://spainhousing.eu/posts/baronotes.html",
+          "notes": "From 1991, from 0 to 100. Based on Ratio_price_cost: 0 when homes sell for 1.8 times the construction cost or less, and 100 when they sell for 2.2 times or more.",
           "@type": "Column"
         },
         {
           "title": "Scarcity_risk",
           "dc:description": "Index to measure the risk of house scarcity",
           "source": "https://spainhousing.eu/posts/baronotes.html",
+          "notes": "From 1929, from 0 to 100. Compares Balance_hogares with the last 30 years: 100 is the largest deficit of homes and 0 the largest surplus.",
           "@type": "Column"
         },
         {
           "title": "Labor_risk",
           "dc:description": "Index to measure the risk of unemployment",
           "source": "https://spainhousing.eu/posts/baronotes.html",
+          "notes": "From 1988, from 0 to 100. High when unemployment is stable or rising, and low when it falls steadily. Also considers the level of unemployment and whether the trend has just reversed.",
           "@type": "Column"
         },
         {
           "title": "Rent_risk",
           "dc:description": "Index to measure the risk of rental prices",
           "source": "https://observatoriodelalquiler.org/barometro-del-alquiler/",
+          "notes": "From 2019. Average number of people who contact each rental listing within ten days, according to Observatorio del Alquiler. Values above 100 are shown as 100: the published averages were 124 in 2024 and 135 in 2025. Not included in Average_risk. The current year is a projection.",
           "@type": "Column"
         },
         {
           "title": "Average_risk",
           "dc:description": "Aerages index to measure the risk of the housing market",
           "source": "(Price_risk+Mortgage_risk+Sales_risk+Wage_risk+Production_risk+Scarcity_risk+Labor_risk)/7",
+          "notes": "From 1975, from 0 to 100. 100 means very high pressure on the housing market and 0 very low. Averages the components available each year; all seven are available only from 2003. Rent_risk is not included.",
           "@type": "Column"
         },
         {
           "title": "Rainbow_curve",
           "dc:description": "Rainbow curve, derived from the demographic curve. Visit blog post for more info",
-          "source": "0.06*((Year-1963)^2)+8.5*(Year-1963)+140, and alt formula -0.025*((Year-1963)^2)+5.5*(Year-1963)+175",
+          "source": "-0.06*((Year-1963)^2)+8.5*(Year-1963)+140, and alt formula -0.025*((Year-1963)^2)+5.5*(Year-1963)+175",
+          "notes": "From 1964 to 2070. Experimental and informative only. It is the central trend line, fitted to the price pattern, that is compared with Real_price_over to see whether prices are high or low in the cycle.",
           "@type": "Column"
         }],
       "@type": "Schema"
