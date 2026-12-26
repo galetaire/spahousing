@@ -15,7 +15,11 @@
   }
   </script>
   <!-- Favicon -->
-  <link rel="icon" href="../public/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="../../public/favicon.ico" sizes="32x32">
+  <link rel="icon" href="../../images/sho-logo/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../images/sho-logo/apple-touch-icon.png">
+  <meta property="og:image" content="https://spainhousing.eu/images/sho-logo/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
   <!-- Calls -->
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.1.2/chart.umd.min.js"></script>
@@ -30,9 +34,9 @@
 <h1>Precios de la vivienda</h1>
 
 <div class="navbar">
-  <button onclick="window.location.href='../index.html'">Indicadores estadísticos 📉</button>
-  <button onclick="window.location.href='../barometer.html'">Barómetro de la vivienda 🌇</button>
-  <button onclick="window.location.href='../metodologia.html'">Metodología 📓</button>
+  <button onclick="window.location.href='../index.html'">Indicadores estadísticos <span class="menu-icon icon-indicator"></span></button>
+  <button onclick="window.location.href='../barometer.html'">Barómetro de la vivienda <span class="menu-icon icon-barometer"></span></button>
+  <button onclick="window.location.href='../metodologia.html'">Metodología <span class="menu-icon icon-methodology"></span></button>
 </div>
 <br>
 <div class="chart-wrapper"><canvas id="priceyearly"></canvas></div>
@@ -49,15 +53,15 @@
   <li><b>↑ Índice Case-Shiller de vivienda (o IPVVR):</b> el índice se construye usando datos de viviendas que se han vendido al menos dos veces durante el periodo de estudio, usando así información de la misma muestra en dos momentos de tiempo distintos.</li>
 </ul>
 
-<canvas id="housecombined"></canvas>
+<div class="chart-wrapper"><canvas id="housecombined"></canvas></div>
 <script src="../data/housecombined.js"></script>
 
 <ul>
   <li>
     ↑ <strong>Precio en varias monedas (de una vivienda de 100m<sup>2</sup>)</strong>: el tipo de cambio usado en todos los casos es la media anual.
     <ul>
-      <li><strong>Eje izquierdo:</strong> Precio en <strong style="color: rgba(68, 114, 196);">euros</strong>.</li>
-      <li><strong>Eje derecho:</strong> Precio en <strong style="color: rgb(84, 130, 52);">dólares</strong>; <strong style="color: rgb(146, 114, 6);">onzas de oro</strong>; o <strong style="color: rgb(209, 125, 0);">bitcoins</strong>.</li>
+      <li><strong>Eje izquierdo:</strong> Precio en <strong class="series-name" style="color: rgba(68, 114, 196);">euros</strong>.</li>
+      <li><strong>Eje derecho:</strong> Precio en <strong class="series-name" style="color: rgb(84, 130, 52);">dólares</strong>; <strong class="series-name" style="color: rgb(146, 114, 6);">onzas de oro</strong>; o <strong style="color: rgb(209, 125, 0);">bitcoins</strong>.</li>
     </ul>
   </li>
 </ul>

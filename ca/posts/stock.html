@@ -15,7 +15,11 @@
   }
   </script>
   <!-- Favicon -->
-  <link rel="icon" href="../public/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="../../public/favicon.ico" sizes="32x32">
+  <link rel="icon" href="../../images/sho-logo/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../images/sho-logo/apple-touch-icon.png">
+  <meta property="og:image" content="https://spainhousing.eu/images/sho-logo/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
   <!-- Calls -->
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.1.2/chart.umd.min.js"></script>
@@ -28,9 +32,9 @@
 <br>
 <h1>Parc d'habitatges</h1>
 <div class="navbar">
-  <button onclick="window.location.href='../index.html'">Indicadors estadístics 📉</button>
-  <button onclick="window.location.href='../barometer.html'">Baròmetre de l'habitatge 🌇</button>
-  <button onclick="window.location.href='../metodologia.html'">Metodologia 📓</button>
+  <button onclick="window.location.href='../index.html'">Indicadors estadístics <span class="menu-icon icon-indicator"></span></button>
+  <button onclick="window.location.href='../barometer.html'">Baròmetre de l'habitatge <span class="menu-icon icon-barometer"></span></button>
+  <button onclick="window.location.href='../metodologia.html'">Metodologia <span class="menu-icon icon-methodology"></span></button>
 </div>
 <br>
 <div class="chart-wrapper"><canvas id="stockyearly"></canvas></div>

@@ -16,7 +16,11 @@
   }
   </script>
   <!-- Favicon -->
-  <link rel="icon" href="public/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="public/favicon.ico" sizes="32x32">
+  <link rel="icon" href="images/sho-logo/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/sho-logo/apple-touch-icon.png">
+  <meta property="og:image" content="https://spainhousing.eu/images/sho-logo/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
   <!-- Calls -->
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.1.2/chart.umd.min.js"></script>
@@ -29,18 +33,12 @@
 <br>
 <br>
 
-<div class="lang-switcher">
-  <button onclick="setLanguage('en')">EN</button>
-  <button onclick="setLanguage('es')">ES</button>
-  <button onclick="setLanguage('ca')">CA</button>
-</div>
-
-<h1>Housing barometer 🌇</h1>
+<h1>Housing barometer <span class="menu-icon icon-barometer"></span></h1>
 
 <div class="navbar">
-  <button onclick="window.location.href='index.html'">Statistical indicators 📉</button>
-  <button onclick="window.location.href='barometer.html'">Housing barometer 🌇</button>
-  <button onclick="window.location.href='methodology.html'">Methodology 📓</button>
+  <button onclick="window.location.href='index.html'">Statistical indicators <span class="menu-icon icon-indicator"></span></button>
+  <button onclick="window.location.href='barometer.html'">Housing barometer <span class="menu-icon icon-barometer"></span></button>
+  <button onclick="window.location.href='methodology.html'">Methodology <span class="menu-icon icon-methodology"></span></button>
 </div>
 
 <p>A quick overview of the general state of the housing market, with all values ranging between 0 and 100 points. It should be interpreted as informative, not as an events predictor.</p>
@@ -127,7 +125,7 @@
 
 <div class="column-container" style="font-size: 16px;">
     <p>The <b>price</b> shows whether it is closer to an all-time high (100) or an all-time low (0), based on data from the past 15 years.</p>
-    <p><strong style="color: rgba(0, 0, 0);">[Not part of our index]</strong> The <b>rent</b> measures the imbalances between supply and demand of rental prices. Curated by <a href="https://observatoriodelalquiler.org/barometro-del-alquiler/" target="_blank">Observatorio del Alquiler</a>.</p>
+    <p><strong class="strong-note">[Not part of our index]</strong> The <b>rent</b> measures the imbalances between supply and demand of rental prices. Curated by <a href="https://observatoriodelalquiler.org/barometro-del-alquiler/" target="_blank">Observatorio del Alquiler</a>.</p>
 </div>
 
 <p><b>🧮 Historical annual close:</b></p>

@@ -15,7 +15,11 @@
   }
   </script>
   <!-- Favicon -->
-  <link rel="icon" href="../public/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="../../public/favicon.ico" sizes="32x32">
+  <link rel="icon" href="../../images/sho-logo/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../images/sho-logo/apple-touch-icon.png">
+  <meta property="og:image" content="https://spainhousing.eu/images/sho-logo/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
   <!-- Calls -->
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.1.2/chart.umd.min.js"></script>
@@ -28,23 +32,23 @@
 <br>
 <h1>Ciclos del precio de la vivienda</h1>
 <div class="navbar">
-  <button onclick="window.location.href='../index.html'">Indicadores estadísticos 📉</button>
-  <button onclick="window.location.href='../barometer.html'">Barómetro de la vivienda 🌇</button>
-  <button onclick="window.location.href='../metodologia.html'">Metodología 📓</button>
+  <button onclick="window.location.href='../index.html'">Indicadores estadísticos <span class="menu-icon icon-indicator"></span></button>
+  <button onclick="window.location.href='../barometer.html'">Barómetro de la vivienda <span class="menu-icon icon-barometer"></span></button>
+  <button onclick="window.location.href='../metodologia.html'">Metodología <span class="menu-icon icon-methodology"></span></button>
 </div>
 <br>
 <p style="font-size: 14px; font-style: italic;">El indicador debe entenderse como algo experimental, pudiendo tener errores o no ser representativo.</p>
-<div class="chart-wrapper" style="border-radius:12px; overflow:hidden; display:inline-block;">
+<div class="chart-wrapper chart-dark" style="border-radius:12px; overflow:hidden; display:inline-block;">
 <canvas id="rainbow" width="700" height="375"></canvas></div>
 <script src="../data/rainbow.js"></script>
 
 <ul>
   <li><strong>Interpretación de colores</strong> ➞
-    <strong style="color: rgba(209, 53, 53);">Rojo</strong> = acusada sobrevaloración;
+    <strong class="series-name" style="color: rgba(209, 53, 53);">Rojo</strong> = acusada sobrevaloración;
     <strong style="color: rgba(224, 120, 16);">Naranja</strong> = ligera sobrevaloración;
     <strong style="color: rgba(201, 161, 0);">Amarillo</strong> = neutral;
     <strong style="color: rgba(12, 160, 111);">Verde</strong> = ligera infravaloración;
-    <strong style="color: rgba(9, 87, 134);">Azul</strong> = acusada infravaloración.
+    <strong class="series-name" style="color: rgba(9, 87, 134);">Azul</strong> = acusada infravaloración.
   </li>
 </ul>
 

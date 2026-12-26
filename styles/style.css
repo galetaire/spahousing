@@ -1,3 +1,40 @@
+/* Colours. Light mode is the default; dark mode only overrides these values. */
+:root {
+  --bg: #ffffff;
+  --text: #333;
+  --link: #045DBF;
+  --footer-link: #383838;
+  --border: #ccc;
+  --table-header-bg: #f9f9f9;
+  --table-link: #007bff;
+  --button-text: black;
+  --button-hover-bg: #e6e6e6;
+  --logo-red: #E5332A;
+  --strong-note: #000;
+  --icon-indicator: url('../images/sho-icons/indicator.svg');
+  --icon-barometer: url('../images/sho-icons/barometer.svg');
+  --icon-methodology: url('../images/sho-icons/methodology.svg');
+  --icon-theme: url('../images/sho-icons/moon.svg');
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #16181b;
+  --text: #e2e4e8;
+  --link: #6db3ff;
+  --footer-link: #b8bcc2;
+  --border: #3a3e44;
+  --table-header-bg: #22252a;
+  --table-link: #6db3ff;
+  --button-text: #e2e4e8;
+  --button-hover-bg: #2a2e34;
+  --strong-note: #ffffff;
+  --icon-indicator: url('../images/sho-icons/indicator-dark.svg');
+  --icon-barometer: url('../images/sho-icons/barometer-dark.svg');
+  --icon-methodology: url('../images/sho-icons/methodology-dark.svg');
+  --icon-theme: url('../images/sho-icons/sun-dark.svg');
+}
+
 * {
   box-sizing: border-box;
 }
@@ -13,12 +50,29 @@ body {
   margin: 0 auto;
   padding: 0 20px 20px 20px;
   font-family: 'Roboto', sans-serif;
-  color: #333;
+  color: var(--text);
+  background-color: var(--bg);
 }
 
 h1 {
   font-size: 38px;
   font-weight: 800;
+}
+
+/* Logo in the home page title, one version per mode; the negative margin keeps it from making the line taller */
+.title-logo {
+  height: 1.5em;
+  margin: -0.5em 0;
+  vertical-align: middle;
+}
+
+.logo-dark,
+:root[data-theme="dark"] .logo-light {
+  display: none;
+}
+
+:root[data-theme="dark"] .logo-dark {
+  display: inline;
 }
 
 h2 {
@@ -28,7 +82,11 @@ h2 {
 
 a:link,
 a:visited {
-  color: #045DBF;
+  color: var(--link);
+}
+
+.strong-note {
+  color: var(--strong-note);
 }
 
 /* Charts */
@@ -46,7 +104,7 @@ a:visited {
 
 #footer a {
   text-decoration: none;
-  color: #383838;
+  color: var(--footer-link);
 }
 
 /* Tables */
@@ -63,11 +121,11 @@ th,
 td {
   padding: 5px 20px;
   text-align: left;
-  border-bottom: 1px solid #ccc;
+  border-bottom: 1px solid var(--border);
 }
 
 th {
-  background-color: #f9f9f9;
+  background-color: var(--table-header-bg);
 }
 
 tr:last-child td {
@@ -75,7 +133,7 @@ tr:last-child td {
 }
 
 td a {
-  color: #007bff;
+  color: var(--table-link);
   text-decoration: none;
 }
 
@@ -93,8 +151,8 @@ td a:hover {
 }
 
 .navbar button {
-  background-color: #ffffff;
-  color: black;
+  background-color: transparent;
+  color: var(--button-text);
   border: none;
   padding: 10px 5px;
   margin-right: 10px;
@@ -107,28 +165,85 @@ td a:hover {
 }
 
 .navbar button:hover {
-  background-color: #e6e6e6;
+  background-color: var(--button-hover-bg);
 }
 
-/* Language switcher */
-.lang-switcher {
-  position: absolute;
-  top: 10px;
-  right: 10px;
+.menu-icon {
+  display: inline-block;
+  width: 1.4em;
+  height: 1.4em;
+  margin: -0.2em 0 -0.2em 2px;
+  vertical-align: middle;
+  background: center / 100% no-repeat;
 }
 
-.lang-switcher button {
-  background-color: #045DBF;
-  color: white;
-  border: none;
-  padding: 5px 10px;
-  margin-left: 5px;
-  border-radius: 5px;
-  cursor: pointer;
+/* Same icons in the barometer and methodology page titles */
+h1 .menu-icon {
+  width: 1.2em;
+  height: 1.2em;
 }
 
-.lang-switcher button:hover {
-  background-color: #0056b3;
+.icon-indicator {
+  width: 1.7em; /* wide, flat drawing: needs more room to look as big as the others */
+  background-image: var(--icon-indicator);
+}
+
+.icon-barometer {
+  background-image: var(--icon-barometer);
+}
+
+.icon-methodology {
+  background-image: var(--icon-methodology);
+}
+
+.icon-theme {
+  margin-left: 0;
+  background-image: var(--icon-theme);
+}
+
+/* Language links and light/dark toggle, at the right end of the menu row */
+.page-controls {
+  display: flex;
+  align-items: center;
+  margin: 0 -10px 5px auto; /* cancel the navbar padding to reach the content's right edge */
+}
+
+.page-controls a,
+.page-controls .theme-toggle {
+  padding: 5px;
+  margin: 0;
+  border-radius: 4px;
+  color: var(--button-text);
+  font-size: 14px;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.page-controls a:hover,
+.page-controls .theme-toggle:hover {
+  background-color: var(--button-hover-bg);
+}
+
+.page-controls a[aria-current] {
+  font-weight: bold;
+  color: #fff;
+  background-color: var(--logo-red);
+}
+
+/* Not enough room next to the menu: move to the top-right corner, above the title */
+@media (max-width: 800px) {
+  .page-controls {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    margin: 0;
+  }
+
+  .page-controls a,
+  .page-controls .theme-toggle {
+    padding: 7px 11px;
+  }
 }
 
 /* Barometer gauges */
@@ -155,6 +270,44 @@ td a:hover {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 20px;
+}
+
+/* Dark mode: charts and gauges are drawn for a white background (black labels and
+   outlines), so they keep a white panel, with light-mode text inside it. */
+:root[data-theme="dark"] .chart-wrapper,
+:root[data-theme="dark"] .gauge-wrapper svg {
+  background-color: #ffffff;
+  color: #333;
+  border-radius: 8px;
+}
+
+:root[data-theme="dark"] .chart-wrapper {
+  padding: 10px;
+}
+
+/* The rainbow chart already draws its own dark background, so it needs no white frame. */
+:root[data-theme="dark"] .chart-wrapper.chart-dark {
+  padding: 0;
+  background-color: transparent;
+}
+
+/* Dark mode: brighten the darker series colours used in the text. */
+:root[data-theme="dark"] .series-name {
+  filter: brightness(1.6);
+}
+
+/* Dark mode: black images (licence icons, GitHub logo, formulas) become white. */
+:root[data-theme="dark"] img[src*="public/"],
+:root[data-theme="dark"] img[src*="github-mark"],
+:root[data-theme="dark"] img[src*="math.vercel.app"] {
+  filter: invert(1);
+}
+
+/* Formulas have a white background: once inverted to black, "screen" makes it disappear.
+   The text colour is for the alt text, which is inverted too. */
+:root[data-theme="dark"] img[src*="math.vercel.app"] {
+  color: #000;
+  mix-blend-mode: screen;
 }
 
 /* Mobile */

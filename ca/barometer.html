@@ -16,7 +16,11 @@
   }
   </script>
   <!-- Favicon -->
-  <link rel="icon" href="public/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="../public/favicon.ico" sizes="32x32">
+  <link rel="icon" href="../images/sho-logo/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../images/sho-logo/apple-touch-icon.png">
+  <meta property="og:image" content="https://spainhousing.eu/images/sho-logo/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
   <!-- Calls -->
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.1.2/chart.umd.min.js"></script>
@@ -29,18 +33,12 @@
 <br>
 <br>
 
-<div class="lang-switcher">
-  <button onclick="setLanguage('en')">EN</button>
-  <button onclick="setLanguage('es')">ES</button>
-  <button onclick="setLanguage('ca')">CA</button>
-</div>
-
-<h1>Baròmetre de l'habitatge 🌇</h1>
+<h1>Baròmetre de l'habitatge <span class="menu-icon icon-barometer"></span></h1>
 
 <div class="navbar">
-  <button onclick="window.location.href='index.html'">Indicadors estadístics 📉</button>
-  <button onclick="window.location.href='barometer.html'">Baròmetre de l'habitatge 🌇</button>
-  <button onclick="window.location.href='metodologia.html'">Metodologia 📓</button>
+  <button onclick="window.location.href='index.html'">Indicadors estadístics <span class="menu-icon icon-indicator"></span></button>
+  <button onclick="window.location.href='barometer.html'">Baròmetre de l'habitatge <span class="menu-icon icon-barometer"></span></button>
+  <button onclick="window.location.href='metodologia.html'">Metodologia <span class="menu-icon icon-methodology"></span></button>
 </div>
 
 <p>Una visió general del mercat de l'habitatge, amb tots els valors entre 0 i 100 punts. El baròmetre no prediu esdeveniments, simplement contextualitza la situació actual.</p>
@@ -127,7 +125,7 @@
 
 <div class="column-container" style="font-size: 16px;">
     <p>El <b>preu</b> mostra si està més a prop d'un màxim històric (100) o d'un mínim històric (0), d'acord amb dades dels darrers 15 anys.</p>
-    <p><strong style="color: rgba(0, 0, 0);">[No és part de l'índex]</strong> El <b>lloguer</b> mesura els desequilibris entre oferta i demanda en els preus. Elaborat per <a href="https://observatoriodelalquiler.org/barometro-del-alquiler/" target="_blank">Observatorio del Alquiler</a>.</p>
+    <p><strong class="strong-note">[No és part de l'índex]</strong> El <b>lloguer</b> mesura els desequilibris entre oferta i demanda en els preus. Elaborat per <a href="https://observatoriodelalquiler.org/barometro-del-alquiler/" target="_blank">Observatorio del Alquiler</a>.</p>
 </div>
 
 <p><b>🧮 Tancament històric per any:</b></p>

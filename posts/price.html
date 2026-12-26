@@ -15,7 +15,11 @@
   }
   </script>
   <!-- Favicon -->
-  <link rel="icon" href="../public/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="../public/favicon.ico" sizes="32x32">
+  <link rel="icon" href="../images/sho-logo/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../images/sho-logo/apple-touch-icon.png">
+  <meta property="og:image" content="https://spainhousing.eu/images/sho-logo/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
   <!-- Calls -->
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.1.2/chart.umd.min.js"></script>
@@ -30,9 +34,9 @@
 <h1>Housing prices</h1>
 
 <div class="navbar">
-  <button onclick="window.location.href='../index.html'">Statistical indicators 📉</button>
-  <button onclick="window.location.href='../barometer.html'">Housing barometer 🌇</button>
-  <button onclick="window.location.href='../methodology.html'">Methodology 📓</button>
+  <button onclick="window.location.href='../index.html'">Statistical indicators <span class="menu-icon icon-indicator"></span></button>
+  <button onclick="window.location.href='../barometer.html'">Housing barometer <span class="menu-icon icon-barometer"></span></button>
+  <button onclick="window.location.href='../methodology.html'">Methodology <span class="menu-icon icon-methodology"></span></button>
 </div>
 <br>
 <div class="chart-wrapper"><canvas id="priceyearly"></canvas></div>
@@ -49,15 +53,15 @@
   <li><b>↑ Case-Shiller housing index (or IPVVR in Spain):</b> the index is constructed using data from those homes that have been sold at least twice within the study period, using information from the same units at two points in time.</li>
 </ul>
 
-<canvas id="housecombined"></canvas>
+<div class="chart-wrapper"><canvas id="housecombined"></canvas></div>
 <script src="../data/housecombined.js"></script>
 
 <ul>
   <li>
     ↑ <strong>Price in various currencies (for a 100m<sup>2</sup> house)</strong>: the rate used all times is the yearly average.
     <ul>
-      <li><strong>Left axis:</strong> Price in <strong style="color: rgba(68, 114, 196);">euros</strong>.</li>
-      <li><strong>Right axis:</strong> Price in <strong style="color: rgb(84, 130, 52);">dollars</strong>; or <strong style="color: rgb(146, 114, 6);">ounces of gold</strong>; or <strong style="color: rgb(209, 125, 0);">bitcoins</strong>.</li>
+      <li><strong>Left axis:</strong> Price in <strong class="series-name" style="color: rgba(68, 114, 196);">euros</strong>.</li>
+      <li><strong>Right axis:</strong> Price in <strong class="series-name" style="color: rgb(84, 130, 52);">dollars</strong>; or <strong class="series-name" style="color: rgb(146, 114, 6);">ounces of gold</strong>; or <strong style="color: rgb(209, 125, 0);">bitcoins</strong>.</li>
     </ul>
   </li>
 </ul>

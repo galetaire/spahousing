@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Spain Housing Observatory"><title>Spain Housing Observatory</title><path fill="#2F3A40" fill-rule="evenodd" stroke="#2F3A40" stroke-width="16" stroke-linejoin="round" d="M256 268 396 372V472H116V372Z"/>
+<path d="M226 480V404A30 30 0 0 1 286 404V480Z" fill="#B1EAFF"/>
+<g transform="translate(256 172) rotate(-20)">
+<rect x="-238" y="-42" width="120.0" height="84" rx="14" fill="#E5332A"/>
+<rect x="-102.0" y="-62" width="220" height="124" rx="14" fill="#E5332A"/>
+<rect x="134.0" y="-78" width="104.0" height="156" rx="14" fill="#2F3A40"/>
+<rect x="200" y="-56" width="20" height="112" rx="10" fill="#B1EAFF"/></g></svg>

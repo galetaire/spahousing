@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Barometer"><title>Barometer</title><rect x="76" y="436" width="360" height="60" rx="14" fill="#E5332A"/>
+<circle cx="256" cy="218" r="202" fill="#2F3A40"/><circle cx="256" cy="218" r="150" fill="#B1EAFF"/>
+<g transform="translate(0 -58)" stroke="#2F3A40" stroke-width="24" stroke-linecap="round"><path d="M152.1 336.0L172.9 324.0"/><path d="M137.8 255.2L161.5 259.3"/><path d="M178.9 184.1L194.3 202.5"/><path d="M256.0 156.0L256.0 180.0"/><path d="M374.2 255.2L350.5 259.3"/><path d="M359.9 336.0L339.1 324.0"/></g>
+<g transform="rotate(40 256 218)"><path d="M238 238 247 102H265L274 238Z" fill="#E5332A" stroke="#E5332A" stroke-width="10" stroke-linejoin="round"/></g>
+<circle cx="256" cy="218" r="36" fill="#E5332A"/></svg>
