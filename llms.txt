@@ -1,0 +1,33 @@
+# Spain Housing Observatory
+
+> Open data and charts on the Spanish housing market: prices, rents, sales, mortgages, wages, housing stock, land, construction costs and more. All data refers to Spain unless otherwise specified. Available in English, Spanish and Catalan.
+
+Anyone can audit this site, including AI agents. Start with metadata.json, then check the values in the main data file, which uses the same variable names.
+
+Before quoting a figure:
+
+- Read the `notes` of that variable in metadata.json. Some figures are estimates or projections, especially for the current year; do not present those as final.
+- The latest available period varies by indicator, because each source has its own publication schedule and lag.
+- `null` in the data file means that no value is available, not zero.
+- Years after the current one only have values for `Rainbow_curve`, which is a model, not observed data.
+- Content is licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/): credit the Spain Housing Observatory (https://spainhousing.eu) and share adaptations under the same license.
+
+## Data
+
+- [metadata.json](https://github.com/galetaire/spahousing/raw/main/public/docs/metadata.json): description, source or formula, and notes for each variable in the main data file
+- [spain_stats_csv.csv](https://github.com/galetaire/spahousing/raw/main/public/docs/spain_stats_csv.csv): main data file, one row per year from 1900
+- [metadata_quarterly.json](https://github.com/galetaire/spahousing/raw/main/public/docs/metadata_quarterly.json): the same information for the quarterly data file
+- [spain_stats_quarterly.csv](https://github.com/galetaire/spahousing/raw/main/public/docs/spain_stats_quarterly.csv): quarterly data file, one row per quarter from 2007
+- [spain_stats_ods.ods](https://github.com/galetaire/spahousing/raw/main/public/docs/spain_stats_ods.ods): spreadsheet version, where the formulas between variables can be seen
+- [Date of the last data collection](https://spainhousing.eu/update-date.js): day/month/year
+
+## Pages
+
+- [Methodology](https://spainhousing.eu/methodology.html): sources, updates and contact
+- [Indicators](https://spainhousing.eu/index.html): list of all the charts, by topic
+- [Housing barometer](https://spainhousing.eu/barometer.html): summary index from 0 to 100, for information only and not a prediction
+
+## Code
+
+- [GitHub repository](https://github.com/galetaire/spahousing): all the data and code
+- [Report an error](https://github.com/galetaire/spahousing/issues): open an issue

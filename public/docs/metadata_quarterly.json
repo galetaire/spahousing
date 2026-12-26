@@ -1,0 +1,96 @@
+{
+  "@context": "https://spainhousing.eu/methodology",
+  "url": "spain_stats_quarterly.csv",
+  "dc:title": "Spainhousing.eu quarterly data table",
+  "dc:description": "All data refers to Spain if not otherwise specified. This table summarizes and describes each of the columns/indicators of the quarterly table",
+  "dc:creator": "https://github.com/galetaire",
+  "tableSchema": {
+    "columns": [
+      {
+        "title": "Quarter",
+        "dc:description": "The quarter to which the data is referred to, written as year + T + quarter number (2007T1 = January to March 2007). In source formulas it is referenced as (n)",
+        "source": "",
+        "notes": "Runs from 2007T1. The latest quarter may be incomplete.",
+        "@type": "Column"
+      },
+      {
+        "title": "HPI",
+        "dc:description": "House Price Index by INE, base 100 2025",
+        "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=79563",
+        "notes": "From 2007T1. INE House Price Index (IPV), general index, national total, 2025 = 100 (INE series IPV1209). Same source as Price_IPV in the yearly table. If INE changes the base year, replace the whole column.",
+        "@type": "Column"
+      },
+      {
+        "title": "Unemployment",
+        "dc:description": "Percentage of unemployment",
+        "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=65219",
+        "notes": "From 2007T1, in percentage. Unemployment rate, both sexes, national total (INE, EPA, series EPA423474), rounded to one decimal at most. INE sometimes revises past quarters, so small differences with the source are possible. Same source as Unemployment_yoy_per in the yearly table.",
+        "@type": "Column"
+      },
+      {
+        "title": "Sales",
+        "dc:description": "Total number of house sales in the quarter",
+        "source": "https://www.ine.es/jaxiT3/Tabla.htm?t=6149",
+        "notes": "From 2007T1. Sum of the three monthly figures published by INE. An incomplete quarter is estimated by taking the average of the 1 or 2 available months then multiplied by 3. Same source as Home_sales in the yearly table.",
+        "@type": "Column"
+      },
+      {
+        "title": "Price_idealista",
+        "dc:description": "Price of buying a house per m2, according to Idealista.com",
+        "source": "(Ide_1+Ide_2+Ide_3)/3",
+        "notes": "From 2007T1, in euros per m2. Average of the months available in the quarter.",
+        "@type": "Column"
+      },
+      {
+        "title": "Price_notaries",
+        "dc:description": "Price (nominal) of buying a house per m2, according to spanish notaries",
+        "source": "https://penotariado.com/inmobiliario/ca/cercador-preu-habitatge",
+        "notes": "From 2007T1, in euros per m2. Sale prices recorded by notaries. The quarterly value is the average of the months available in the quarter (for example, average of the three months). For accessing the data you must have a registered account.",
+        "@type": "Column"
+      },
+      {
+        "title": "Spread",
+        "dc:description": "Percentage difference between the Idealista price and the notaries price",
+        "source": "|100-(Price_notaries*100/Price_idealista)|",
+        "notes": "From 2007T1, in percentage of the Idealista price, absolute value. It could hint at the level of discount between the asking price and the final sale price.",
+        "@type": "Column"
+      },
+      {
+        "title": "Av_Spread",
+        "dc:description": "Running average of the Spread since 2007T1",
+        "source": "AVERAGE(Spread(2007T1):Spread(n))",
+        "notes": "From 2007T1, in percentage. Average of Spread from 2007T1 up to each quarter, so past values do not change when new quarters are added. It shows whether the current Spread is above or below its historical level.",
+        "@type": "Column"
+      },
+      {
+        "title": "Sharp_change",
+        "dc:description": "Idealista price adjusted by the latest quarterly change in the notaries price",
+        "source": "Price_idealista(n)+[Price_notaries(n)-Price_notaries(n-1)]",
+        "notes": "From 2007T1, in euros per m2. Signal to capture trend changes: it moves above Price_idealista when the notaries price rises in the quarter, and below it when it falls. 2007T1 is equal to Price_idealista, because there is no previous quarter.",
+        "@type": "Column"
+      },
+      {
+        "title": "Ide_1",
+        "dc:description": "Price of buying a house per m2 in the first month of the quarter, according to Idealista.com",
+        "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/",
+        "notes": "From 2007T1, in euros per m2. Asking prices in listings, total for Spain. Used to calculate Price_idealista.",
+        "@type": "Column"
+      },
+      {
+        "title": "Ide_2",
+        "dc:description": "Price of buying a house per m2 in the second month of the quarter, according to Idealista.com",
+        "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/",
+        "notes": "From 2007T1, in euros per m2. Asking prices in listings, total for Spain. Used to calculate Price_idealista.",
+        "@type": "Column"
+      },
+      {
+        "title": "Ide_3",
+        "dc:description": "Price of buying a house per m2 in the third month of the quarter, according to Idealista.com",
+        "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/",
+        "notes": "From 2007T1, in euros per m2. Asking prices in listings, total for Spain. Used to calculate Price_idealista.",
+        "@type": "Column"
+      }
+    ]
+  },
+  "@type": "Table"
+}

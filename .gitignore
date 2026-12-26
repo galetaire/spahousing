@@ -31,3 +31,6 @@ node_modules
 
 # Visual Studio Code
 .vscode
+
+# Local working spreadsheet (the published one is spain_stats_ods.ods)
+public/docs/Stats_Hab_Esp.xlsx
