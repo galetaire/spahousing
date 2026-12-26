@@ -90,9 +90,8 @@ function createLanguageLinks() {
 // Light / dark mode
 // ---------------------------------------------------------------------------
 
-// The visitor's choice is remembered; until they choose, the system setting is used.
+// Light is the default; the visitor's own choice is remembered.
 const THEME_STORAGE_KEY = 'theme';
-const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
 
 // Toggle button label in each language: [switch to dark, switch to light].
 const THEME_TOGGLE_LABELS = {
@@ -135,12 +134,7 @@ function toggleTheme() {
 }
 
 // Runs while the <head> loads, before the page is drawn, so there is no flash of the wrong theme.
-applyTheme(savedTheme() || (systemPrefersDark.matches ? 'dark' : 'light'));
-
-// Follow changes to the system setting until the visitor makes their own choice.
-systemPrefersDark.addEventListener('change', event => {
-  if (!savedTheme()) applyTheme(event.matches ? 'dark' : 'light');
-});
+applyTheme(savedTheme() || 'light');
 
 function createThemeToggle() {
   const icon = document.createElement('span');
