@@ -1,24 +1,37 @@
 # Description
 
-The market monitored on this website is the Spanish real estate market 🏠. The whole project can be forked and is under the CC BY-SA 4.0. The author supports open knowledge and only requires attribution and sharing adaptations under the same license.
+The market monitored on [spainhousing.eu](https://spainhousing.eu) is the Spanish real estate market 🏠. The whole project can be forked and is under the CC BY-SA 4.0. The author supports open knowledge and only requires attribution and sharing adaptations under the same license.
 
 # About the database
 
 The database is hardcoded, since it relies on many dispersed sources, some have APIs, but most not. And even so I try to be cautious and avoid mistakes, errors can occur, so I encourage the review and verification of the database. If encountered any, the creation of ``Issues`` and ``Pull requests`` for the database are welcome, you can also reach me through various channels.
 
 The database can be found in [spahousing/public/docs/](https://github.com/galetaire/spahousing/tree/main/public/docs), presented in two different file formats.
-  - [spain_stats_ods.ods](https://github.com/galetaire/spahousing/blob/main/public/docs/spain_stats_ods.ods)
-  - [spain_stats_csv.csv](https://github.com/galetaire/spahousing/blob/main/public/docs/spain_stats_csv.csv)
+  - [spain_stats_ods.ods](https://github.com/galetaire/spahousing/blob/main/public/docs/spain_stats_ods.ods): full spreadsheet, yearly and quarterly
+  - [spain_stats_csv.csv](https://github.com/galetaire/spahousing/blob/main/public/docs/spain_stats_csv.csv): yearly data
+  - [spain_stats_quarterly.csv](https://github.com/galetaire/spahousing/blob/main/public/docs/spain_stats_quarterly.csv): quarterly data
 
-Full review and modification is better to be done in ``.ods``, since some indicators are originated from other internal indicators, and the formulas can only be seen and edited in the mentioned format. Also, some simple formulas might be calculate on the fly at the chart code level, example:
+Full review and modification is better to be done in ``.ods``, since some indicators are originated from other internal indicators, and the formulas can only be seen and edited in the mentioned format. Also, some simple formulas might be calculated on the fly at the chart code level, example:
 
 ```
-var rangeOne = employed100.map(function(d) {return d.Employed_constr / d.Total_population * 100}).slice(rangeStart, rangeEnd);
+const rangeOne = employed100.map(function(d) {return d.Employed_constr / d.Total_population * 100}).slice(rangeStart, rangeEnd);
 ```
 
-Sources, formulas and variable names can be consulted at the ``metadata.json`` file.
+Sources, formulas and variable names can be consulted at the metadata files.
 
-- [Metadata.json](https://github.com/galetaire/spahousing/raw/main/public/docs/metadata.json)
+- [metadata.json](https://github.com/galetaire/spahousing/raw/main/public/docs/metadata.json): yearly data
+- [metadata_quarterly.json](https://github.com/galetaire/spahousing/raw/main/public/docs/metadata_quarterly.json): quarterly data
+
+# Guidance for AI agents
+
+- **Start with** [metadata.json](https://github.com/galetaire/spahousing/raw/main/public/docs/metadata.json): it describes each variable, its source or formula, and how it was collected and adjusted.
+- **Then check the values** in [spain_stats_csv.csv](https://github.com/galetaire/spahousing/raw/main/public/docs/spain_stats_csv.csv), which uses the same variable names.
+- **For quarterly data**, do the same with [metadata_quarterly.json](https://github.com/galetaire/spahousing/raw/main/public/docs/metadata_quarterly.json) and [spain_stats_quarterly.csv](https://github.com/galetaire/spahousing/raw/main/public/docs/spain_stats_quarterly.csv).
+- **Keep in mind** that some figures are estimates or projections, especially for the current year. The notes for each variable say which. ``null`` means that no value is available, not zero.
+- **If you propose changes**, keep the ``.ods`` and ``.csv`` files in line with each other, and update the page text in English, Spanish (``es/``) and Catalan (``ca/``).
+- **Found an error?** Please [open an issue](https://github.com/galetaire/spahousing/issues).
+
+There is also a summary for AI agents at [llms.txt](https://spainhousing.eu/llms.txt).
 
 # About the data visualizations
 
