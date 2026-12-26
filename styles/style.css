@@ -2,11 +2,11 @@
 :root {
   --bg: #ffffff;
   --text: #333;
-  --link: #045DBF;
+  --link: #2F3A40; /* logo dark grey */
+  --link-hover: #DB2B22; /* logo red, slightly darker so small text reads well */
   --footer-link: #383838;
   --border: #ccc;
   --table-header-bg: #f9f9f9;
-  --table-link: #007bff;
   --button-text: black;
   --button-hover-bg: #e6e6e6;
   --logo-red: #E5332A;
@@ -21,11 +21,11 @@
   color-scheme: dark;
   --bg: #16181b;
   --text: #e2e4e8;
-  --link: #6db3ff;
+  --link: #E6EDF0; /* logo light grey */
+  --link-hover: #FF6B63; /* logo red, lighter for the dark background */
   --footer-link: #b8bcc2;
   --border: #3a3e44;
   --table-header-bg: #22252a;
-  --table-link: #6db3ff;
   --button-text: #e2e4e8;
   --button-hover-bg: #2a2e34;
   --strong-note: #ffffff;
@@ -85,6 +85,10 @@ a:visited {
   color: var(--link);
 }
 
+a:hover {
+  color: var(--link-hover);
+}
+
 .strong-note {
   color: var(--strong-note);
 }
@@ -130,15 +134,6 @@ th {
 
 tr:last-child td {
   border-bottom: none;
-}
-
-td a {
-  color: var(--table-link);
-  text-decoration: none;
-}
-
-td a:hover {
-  text-decoration: underline;
 }
 
 /* Navbar */
