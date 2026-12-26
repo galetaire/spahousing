@@ -1,7 +1,7 @@
 // Builds the chart from the rows of the dataset
 function makeChart(pricequarterly) {
   const rangeStart = 0;
-  const rangeEnd = new Date().getFullYear() - 1948;
+  const rangeEnd = new Date().getFullYear() - 1946;
   const rangeLabels = pricequarterly.map(function(d) { return d.Quarter}).slice(rangeStart, rangeEnd);
   const rangeOne = pricequarterly.map(function(d) { return d.Price_idealista}).slice(rangeStart, rangeEnd);
   const rangeTwo = pricequarterly.map(function(d) { return d.Price_notaries}).slice(rangeStart, rangeEnd);

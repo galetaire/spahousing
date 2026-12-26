@@ -1,7 +1,7 @@
 // Builds the chart from the rows of the dataset
 function makeChart(salesquarterly) {
   const rangeStart = 0;
-  const rangeEnd = new Date().getFullYear() - 1948;
+  const rangeEnd = new Date().getFullYear() - 1946;
   const rangeLabels = salesquarterly.map(function(d) { return d.Quarter}).slice(rangeStart, rangeEnd);
   const rangeOne = salesquarterly.map(function(d) { return d.Sales}).slice(rangeStart, rangeEnd);
   const rangeTwo = salesquarterly.map(function(d) { return d.HPI}).slice(rangeStart, rangeEnd);
