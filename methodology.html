@@ -47,13 +47,16 @@
 <table>
   <thead>
     <tr>
-      <th>Files (available in csv + metadata)</th>
+      <th>Files (available in ods, csv + metadata)</th>
       <th>Access</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td>Comma Separated Values (.csv)</td><td><a href="https://github.com/galetaire/spahousing/raw/main/public/docs/spain_stats_csv.csv" target="_blank">Download</a></td></tr>
-    <tr><td>Metadata descriptors (.json)</td><td><a href="https://github.com/galetaire/spahousing/raw/main/public/docs/metadata.json" target="_blank">Download</a></td></tr>
+    <tr><td>Full spreadsheet, yearly and quarterly (.ods)</td><td><a href="https://github.com/galetaire/spahousing/raw/main/public/docs/spain_stats_ods.ods" target="_blank">Download</a></td></tr>
+    <tr><td>Yearly data (.csv)</td><td><a href="https://github.com/galetaire/spahousing/raw/main/public/docs/spain_stats_csv.csv" target="_blank">Download</a></td></tr>
+    <tr><td>Yearly metadata (.json)</td><td><a href="https://github.com/galetaire/spahousing/raw/main/public/docs/metadata.json" target="_blank">Download</a></td></tr>
+    <tr><td>Quarterly data (.csv)</td><td><a href="https://github.com/galetaire/spahousing/raw/main/public/docs/spain_stats_quarterly.csv" target="_blank">Download</a></td></tr>
+    <tr><td>Quarterly metadata (.json)</td><td><a href="https://github.com/galetaire/spahousing/raw/main/public/docs/metadata_quarterly.json" target="_blank">Download</a></td></tr>
   </tbody>
 </table>
 
@@ -66,10 +69,11 @@
 <script src="update-date.js"></script>
 
 <h2>Guidance for AI agents</h2>
-<p>This site can be audited by anyone, including AI agents: all the data and code are in the <a href="https://github.com/galetaire/spahousing" target="_blank">GitHub repository</a>.</p>
+<p>All the data and code are in the <a href="https://github.com/galetaire/spahousing" target="_blank">GitHub repository</a>.</p>
 <ul>
   <li><b>Start with</b> <a href="https://github.com/galetaire/spahousing/raw/main/public/docs/metadata.json" target="_blank">metadata.json</a>: it describes each variable, its source or formula, and how it was collected and adjusted.</li>
   <li><b>Then check the values</b> in <a href="https://github.com/galetaire/spahousing/raw/main/public/docs/spain_stats_csv.csv" target="_blank">spain_stats_csv.csv</a>, which uses the same variable names.</li>
+  <li><b>For quarterly data</b>, do the same with <a href="https://github.com/galetaire/spahousing/raw/main/public/docs/metadata_quarterly.json" target="_blank">metadata_quarterly.json</a> and <a href="https://github.com/galetaire/spahousing/raw/main/public/docs/spain_stats_quarterly.csv" target="_blank">spain_stats_quarterly.csv</a>.</li>
   <li><b>Keep in mind</b> that some figures are estimates or projections, especially for the current year. The notes for each variable say which.</li>
   <li><b>Found an error?</b> Please <a href="https://github.com/galetaire/spahousing/issues" target="_blank">open an issue</a> on GitHub.</li>
 </ul>
