@@ -136,6 +136,16 @@ tr:last-child td {
   border-bottom: none;
 }
 
+/* Home page lists: fixed columns, so the links line up in both tables */
+.index-table {
+  table-layout: fixed;
+}
+
+.index-table td:last-child {
+  width: 35%;
+  white-space: nowrap;
+}
+
 /* Navbar */
 .navbar {
   padding: 10px 10px;
