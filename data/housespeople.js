@@ -14,8 +14,8 @@ function makeChart(housespeople) {
         {
           label: "Growth of population",
           data: rangeOne,
-          backgroundColor: 'rgba(91, 155, 213, 0.8)',
-          borderColor: 'rgb(91, 155, 213, 1)',
+          backgroundColor: 'rgba(0, 204, 153, 0.9)',
+          borderColor: 'rgb(0, 204, 153, 1)',
           borderWidth: 1,
           pointStyle: 'circle',
           pointBorderColor: 'rgb(38, 0, 0, 0.8)',
@@ -26,8 +26,8 @@ function makeChart(housespeople) {
         {
           label: "Growth of housing stock",
           data: rangeTwo,
-          backgroundColor: 'rgba(0, 204, 153, 0.9)',
-          borderColor: 'rgb(0, 204, 153, 1)',
+          backgroundColor: 'rgba(91, 155, 213, 0.8)',
+          borderColor: 'rgb(91, 155, 213, 1)',
           borderWidth: 1,
           pointStyle: 'circle',
           pointBorderColor: 'rgb(38, 0, 0, 0.8)',
