@@ -31,12 +31,12 @@ function makeChart(cement) {
           data: rangeTwo,
           backgroundColor: ctx =>
             ctx.parsed.y >= 0
-              ? 'rgba(91, 155, 213, 0.8)'
-              : 'rgba(255, 153, 0, 0.9)',
+              ? 'rgb(255, 153, 0, 1)'
+              : 'rgba(255, 153, 0, 1)',
           borderColor: ctx =>
             ctx.parsed.y >= 0
-              ? 'rgba(91, 155, 213, 1)'
-              : 'rgba(255, 153, 0, 1)',
+              ? 'rgb(0, 0, 0, 1)'
+              : 'rgba(0, 0, 0, 1)',
           categoryPercentage: 1,
           borderWidth: 1,
         },
@@ -44,6 +44,7 @@ function makeChart(cement) {
     },
     options: {
       plugins: {
+        datalabels: false,
     tooltip: {
       callbacks: {
         label(ctx) {
