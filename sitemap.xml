@@ -1,48 +1,549 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- index -->
   <url>
-    <loc>https://spainhousing.eu/posts/price.html</loc>
+    <loc>https://spainhousing.eu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/"/>
   </url>
   <url>
-    <loc>https://spainhousing.eu/posts/rent.html</loc>
+    <loc>https://spainhousing.eu/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/"/>
   </url>
   <url>
-    <loc>https://spainhousing.eu/posts/sales.html</loc>
+    <loc>https://spainhousing.eu/ca/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/"/>
+  </url>
+
+  <!-- barometer -->
+  <url>
+    <loc>https://spainhousing.eu/barometer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/barometer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/barometer.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/barometer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/barometer.html"/>
   </url>
   <url>
-    <loc>https://spainhousing.eu/posts/credit.html</loc>
+    <loc>https://spainhousing.eu/es/barometer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/barometer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/barometer.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/barometer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/barometer.html"/>
   </url>
   <url>
-    <loc>https://spainhousing.eu/posts/monetary.html</loc>
+    <loc>https://spainhousing.eu/ca/barometer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/barometer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/barometer.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/barometer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/barometer.html"/>
+  </url>
+
+  <!-- methodology -->
+  <url>
+    <loc>https://spainhousing.eu/methodology.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/methodology.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/metodologia.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/metodologia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/methodology.html"/>
   </url>
   <url>
-    <loc>https://spainhousing.eu/posts/labor.html</loc>
+    <loc>https://spainhousing.eu/es/metodologia.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/methodology.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/metodologia.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/metodologia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/methodology.html"/>
   </url>
   <url>
-    <loc>https://spainhousing.eu/posts/wages.html</loc>
+    <loc>https://spainhousing.eu/ca/metodologia.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/methodology.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/metodologia.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/metodologia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/methodology.html"/>
+  </url>
+
+  <!-- posts/baronotes -->
+  <url>
+    <loc>https://spainhousing.eu/posts/baronotes.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/baronotes.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/baronotes.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/baronotes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/baronotes.html"/>
   </url>
   <url>
-    <loc>https://spainhousing.eu/posts/stock.html</loc>
+    <loc>https://spainhousing.eu/es/posts/baronotes.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/baronotes.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/baronotes.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/baronotes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/baronotes.html"/>
   </url>
   <url>
-    <loc>https://spainhousing.eu/posts/land.html</loc>
+    <loc>https://spainhousing.eu/ca/posts/baronotes.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/baronotes.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/baronotes.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/baronotes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/baronotes.html"/>
+  </url>
+
+  <!-- posts/buildingcost -->
+  <url>
+    <loc>https://spainhousing.eu/posts/buildingcost.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/buildingcost.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/buildingcost.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/buildingcost.html"/>
   </url>
   <url>
-    <loc>https://spainhousing.eu/posts/funding.html</loc>
+    <loc>https://spainhousing.eu/es/posts/buildingcost.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/buildingcost.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/buildingcost.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/buildingcost.html"/>
   </url>
+
+  <!-- posts/cost -->
   <url>
     <loc>https://spainhousing.eu/posts/cost.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/cost.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/cost.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/cost.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/cost.html"/>
   </url>
   <url>
-    <loc>https://spainhousing.eu/posts/ownership.html</loc>
+    <loc>https://spainhousing.eu/es/posts/cost.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/cost.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/cost.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/cost.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/cost.html"/>
   </url>
   <url>
-    <loc>https://spainhousing.eu/posts/roi.html</loc>
+    <loc>https://spainhousing.eu/ca/posts/cost.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/cost.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/cost.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/cost.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/cost.html"/>
   </url>
+
+  <!-- posts/credit -->
+  <url>
+    <loc>https://spainhousing.eu/posts/credit.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/credit.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/credit.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/credit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/credit.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/credit.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/credit.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/credit.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/credit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/credit.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/credit.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/credit.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/credit.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/credit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/credit.html"/>
+  </url>
+
+  <!-- posts/funding -->
+  <url>
+    <loc>https://spainhousing.eu/posts/funding.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/funding.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/funding.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/funding.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/funding.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/funding.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/funding.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/funding.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/funding.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/funding.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/funding.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/funding.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/funding.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/funding.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/funding.html"/>
+  </url>
+
+  <!-- posts/housescarcity -->
+  <url>
+    <loc>https://spainhousing.eu/posts/housescarcity.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/housescarcity.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/housescarcity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/housescarcity.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/housescarcity.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/housescarcity.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/housescarcity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/housescarcity.html"/>
+  </url>
+
+  <!-- posts/labor -->
+  <url>
+    <loc>https://spainhousing.eu/posts/labor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/labor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/labor.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/labor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/labor.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/labor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/labor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/labor.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/labor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/labor.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/labor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/labor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/labor.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/labor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/labor.html"/>
+  </url>
+
+  <!-- posts/land -->
+  <url>
+    <loc>https://spainhousing.eu/posts/land.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/land.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/land.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/land.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/land.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/land.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/land.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/land.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/land.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/land.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/land.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/land.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/land.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/land.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/land.html"/>
+  </url>
+
+  <!-- posts/landprice -->
+  <url>
+    <loc>https://spainhousing.eu/posts/landprice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/landprice.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/landprice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/landprice.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/landprice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/landprice.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/landprice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/landprice.html"/>
+  </url>
+
+  <!-- posts/marketcap -->
+  <url>
+    <loc>https://spainhousing.eu/posts/marketcap.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/marketcap.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/marketcap.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/marketcap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/marketcap.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/marketcap.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/marketcap.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/marketcap.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/marketcap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/marketcap.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/marketcap.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/marketcap.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/marketcap.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/marketcap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/marketcap.html"/>
+  </url>
+
+  <!-- posts/monetary -->
+  <url>
+    <loc>https://spainhousing.eu/posts/monetary.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/monetary.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/monetary.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/monetary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/monetary.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/monetary.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/monetary.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/monetary.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/monetary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/monetary.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/monetary.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/monetary.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/monetary.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/monetary.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/monetary.html"/>
+  </url>
+
+  <!-- posts/multivariate -->
   <url>
     <loc>https://spainhousing.eu/posts/multivariate.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/multivariate.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/multivariate.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/multivariate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/multivariate.html"/>
   </url>
   <url>
-    <loc>https://spainhousing.eu/posts/rainbow.html</loc>
+    <loc>https://spainhousing.eu/es/posts/multivariate.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/multivariate.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/multivariate.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/multivariate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/multivariate.html"/>
   </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/multivariate.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/multivariate.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/multivariate.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/multivariate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/multivariate.html"/>
+  </url>
+
+  <!-- posts/ownership -->
+  <url>
+    <loc>https://spainhousing.eu/posts/ownership.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/ownership.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/ownership.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/ownership.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/ownership.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/ownership.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/ownership.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/ownership.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/ownership.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/ownership.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/ownership.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/ownership.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/ownership.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/ownership.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/ownership.html"/>
+  </url>
+
+  <!-- posts/papindex -->
+  <url>
+    <loc>https://spainhousing.eu/posts/papindex.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/papindex.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/papindex.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/papindex.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/papindex.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/papindex.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/papindex.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/papindex.html"/>
+  </url>
+
+  <!-- posts/price -->
+  <url>
+    <loc>https://spainhousing.eu/posts/price.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/price.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/price.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/price.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/price.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/price.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/price.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/price.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/price.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/price.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/price.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/price.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/price.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/price.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/price.html"/>
+  </url>
+
+  <!-- posts/rainbow -->
+  <url>
+    <loc>https://spainhousing.eu/posts/rainbow.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/rainbow.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/rainbow.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/rainbow.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/rainbow.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/rainbow.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/rainbow.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/rainbow.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/rainbow.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/rainbow.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/rainbow.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/rainbow.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/rainbow.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/rainbow.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/rainbow.html"/>
+  </url>
+
+  <!-- posts/realprice -->
+  <url>
+    <loc>https://spainhousing.eu/posts/realprice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/realprice.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/realprice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/realprice.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/realprice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/realprice.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/realprice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/realprice.html"/>
+  </url>
+
+  <!-- posts/rent -->
+  <url>
+    <loc>https://spainhousing.eu/posts/rent.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/rent.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/rent.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/rent.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/rent.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/rent.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/rent.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/rent.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/rent.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/rent.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/rent.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/rent.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/rent.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/rent.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/rent.html"/>
+  </url>
+
+  <!-- posts/roi -->
+  <url>
+    <loc>https://spainhousing.eu/posts/roi.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/roi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/roi.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/roi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/roi.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/roi.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/roi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/roi.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/roi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/roi.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/roi.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/roi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/roi.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/roi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/roi.html"/>
+  </url>
+
+  <!-- posts/sales -->
+  <url>
+    <loc>https://spainhousing.eu/posts/sales.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/sales.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/sales.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/sales.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/sales.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/sales.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/sales.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/sales.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/sales.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/sales.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/sales.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/sales.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/sales.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/sales.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/sales.html"/>
+  </url>
+
+  <!-- posts/stock -->
+  <url>
+    <loc>https://spainhousing.eu/posts/stock.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/stock.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/stock.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/stock.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/stock.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/stock.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/stock.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/stock.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/stock.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/stock.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/stock.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/stock.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/stock.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/stock.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/stock.html"/>
+  </url>
+
+  <!-- posts/stocknotes -->
+  <url>
+    <loc>https://spainhousing.eu/posts/stocknotes.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/stocknotes.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/stocknotes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/stocknotes.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/stocknotes.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/stocknotes.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/stocknotes.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/stocknotes.html"/>
+  </url>
+
+  <!-- posts/wages -->
+  <url>
+    <loc>https://spainhousing.eu/posts/wages.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/wages.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/wages.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/wages.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/wages.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/es/posts/wages.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/wages.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/wages.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/wages.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/wages.html"/>
+  </url>
+  <url>
+    <loc>https://spainhousing.eu/ca/posts/wages.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spainhousing.eu/posts/wages.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spainhousing.eu/es/posts/wages.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://spainhousing.eu/ca/posts/wages.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spainhousing.eu/posts/wages.html"/>
+  </url>
+
 </urlset>
