@@ -35,3 +35,6 @@ node_modules
 # Local working spreadsheets, never upload (the published one is spain_stats_ods.ods)
 public/docs/Stats_Hab_Esp.xlsx
 public/docs/Stats_Hab_Esp_charts.xlsx
+
+# Local note, not part of the site
+images/sho-logo/head-snippet.html
